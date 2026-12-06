@@ -1,69 +1,69 @@
-# New since last run · 2026-12-05
+# New since last run · 2026-12-06
 
-72 new · 3917 relevant roles tracked in total
+49 new · 3913 relevant roles tracked in total
 
-## Software (40)
-- **Parsons**: [Computer Engineering Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303)  
-  Remote in USA · Spring 2027 · posted 2026-12-04
-- **Rescale**: [Software Engineer Intern - AI](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true)  
-  Remote in USA · posted 2026-12-04
-- **Starfish Space**: [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true)  
-  Tukwila, WA · Summer 2027 · posted 2026-12-05
-- **Starfish Space**: [Software Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e)  
-  Tukwila, Washington · Summer 2027 · posted 2026-12-05
-- **McKinstry**: [AI Software Development Intern](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false)  
-  Seattle, WA · Summer 2027 · posted 2026-12-04
-- **US Foods**: [Application Developer Intern](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447)  
-  Rosemont, IL · Summer 2027 · posted 2026-12-04
-- **KLA**: [Systems Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2)  
-  Milpitas, CA · posted 2026-12-04
-- **Auburn University**: [Student Web Assistant Intern](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us)  
-  Auburn, AL · posted 2026-12-04
-- **Littelfuse**: [Engineering Intern - Industrial Fuses](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129)  
-  Champaign, IL · posted 2026-12-04
-- **NCR Voyix**: [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3)  
-  Atlanta, GA · Summer 2027 · posted 2026-12-04
-- **Bloom Energy**: [MLOps Software Engineer Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612)  
-  San Jose, CA · posted 2026-12-04
-- **Applied Materials**: [Systems Engineering Intern - Optics](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526)  
-  Santa Clara, CA · Summer 2027 · posted 2026-12-04
-- **General Motors**: [AI Acceleration Engineering Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048)  
-  Warren, MI · Summer 2027 · posted 2026-12-04
-- **Tactile Medical**: [Salesforce Software Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009)  
-  Minneapolis, MN · Summer 2027 · posted 2026-12-04
-- **Crane Co.**: [Software Engineer Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036)  
-  Lynnwood, WA · Summer 2027 · posted 2026-12-04
-- +25 more in `data/new_today.csv`
+## Software (18)
+- **Rescale**: [Intern - Software Engineer, AI](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912)  
+  Remote (United States); Remote · posted 2026-12-04
+- **TE Connectivity**: [Software Engineer Intern](https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000/?ats=successfactors)  
+  Webster, NY · Summer 2027 · posted 2026-10-14
+- **US Foods**: [Intern - Application Developer - Hybrid: Onsite & Remote](https://www.usfoods.com)  
+  Rosemont, IL
+- **Raytheon**: [Part Time Co-op - Software Engineer - Remote](https://www.rtx.com)  
+  Richardson, TX
+- **Skyworks**: [Digital Systems Engineering Intern](https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors)  
+  United States · posted 2026-10-28
+- **Skyworks**: [Characterization Engineering Intern](https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100/?ats=successfactors)  
+  United States · posted 2026-10-28
+- **Skyworks**: [Test Engineering Intern](https://careers.skyworksinc.com/job/Chelmsford-Test-Engineering-Intern-MA-01824-2558/1444081600/?ats=successfactors)  
+  United States · posted 2026-10-27
+- **Skyworks**: [Software Engineer Intern - Software R&D](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors)  
+  United States · posted 2026-10-26
+- **Skyworks**: [Software Engineer Intern](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors)  
+  United States · posted 2026-09-21
+- **Skyworks**: [Radio Frequency Front End Modules Co-op](https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Modules-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1422359300/?ats=successfactors)  
+  United States · Summer 2027, Fall 2027 · posted 2026-08-24
+- **i3 Corps**: [Software Engineering Internship](https://i3-corps.com)  
+  Huntsville, AL
+- **Chick-fil-A**: [Digital Transformation & Technology Software Engineer Intern - Summer 2027](https://www.chick-fil-a.com)  
+  Atlanta, GA · Summer 2027
+- **Crane Co.**: [Software Engineering Intern](https://www.craneco.com/)  
+  Lynnwood, WA
+- **NCR**: [Software Engineer Intern](https://www.ncr.com)  
+  Atlanta, GA
+- **T-Mobile**: [Summer 2027 Software Engineering - AI & Data Intelligence Internship](https://www.t-mobile.com)  
+  Bellevue, WA · Summer 2027
+- +3 more in `data/new_today.csv`
 
-## Data (32)
-- **Seven Research**: [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
-  NYC · Summer 2027 · posted 2026-12-05
-- **Seven Research**: [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
-  New York · posted 2026-12-05
-- **DLH**: [AI & Technology Support Intern](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007)  
-  Remote in USA · posted 2026-12-04
-- **Lazard**: [Data Governance Intern](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894)  
-  NYC · Summer 2027 · posted 2026-12-04
-- **Rescale**: [Agentic AI Solutions Intern](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true)  
-  Remote in USA · Spring 2027 · posted 2026-12-04
-- **DLH**: [AI & Technology Support Intern (Job 1552)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007)  
-  United States - Remote; Remote · posted 2026-12-04
-- **LabCorp**: [Financial Analytics & Technology Intern - Financial Analytics Team](https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761)  
-  Remote in USA · Summer 2027 · posted 2026-09-11
-- **DLH Corporation**: [AI & Technology Support Intern](https://go.vansh.nyc/1ST?s=y)  
-  Remote United States · Summer 2027
-- **Moog**: [Intern - IT Computer Science - Data Analytics](https://www.moog.com)  
-  Buffalo, NY
-- **TerraPower**: [Operations Technical Data Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009)  
-  Everett, WA · Summer 2027 · posted 2026-12-05
-- **First Financial Bank**: [Advanced Analytics & Product Delivery Intern](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461)  
-  Cincinnati, OH · Summer 2027 · posted 2026-12-04
-- **McKinstry**: [AI Intern](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false)  
-  Seattle, WA · Summer 2027 · posted 2026-12-04
-- **Jones Lang LaSalle**: [Data Analytics Intern](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413)  
-  Atlanta, GA · Summer 2027 · posted 2026-12-04
-- **North Carolina's Electric Cooperatives**: [Data Analyst Intern](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354)  
-  Raleigh, NC · posted 2026-12-04
-- **RaceTrac**: [Data Governance Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042)  
-  Atlanta, GA · Summer 2027 · posted 2026-12-04
-- +17 more in `data/new_today.csv`
+## Data (31)
+- **Rescale**: [Intern - Agentic AI Solutions](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3)  
+  Remote (United States); Remote · posted 2026-12-04
+- **Baxter**: [Associate Data Scientist Co-op](https://www.baxter.com)  
+  Skaneateles, NY
+- **Lockheed Martin**: [AI/ Supply Chain Intelligence Intern](https://www.lockheedmartin.com)  
+  Remote - Four, MI
+- **KLA**: [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)  
+  Milpitas, CA · Winter 2027, Spring 2028, Summer 2028 · posted 2026-12-05
+- **Susquehanna International Group**: [Machine Learning Research Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false)  
+  Bala Cynwyd, PA · posted 2026-11-05
+- **Skyworks**: [AI/ML Intern](https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors)  
+  United States · Winter 2027, Summer 2027, Fall 2027 · posted 2026-09-24
+- **Colgate-Palmolive**: [Customer Experience Service Center Analyst Intern](https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors)  
+  Overland Park, KS · Summer 2027 · posted 2026-09-23
+- **Colgate-Palmolive**: [CX Measurement Analyst Intern](https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors)  
+  Overland Park, KS · Summer 2027 · posted 2026-09-23
+- **Skyworks**: [Data Engineering Co-op](https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors)  
+  United States · Summer 2027, Fall 2027 · posted 2026-08-28
+- **Skyworks**: [Audio AI Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors)  
+  Hillsboro, OR · Summer 2027 · posted 2026-08-15
+- **Frost**: [Security Analyst Intern](https://go.vansh.nyc/1Ts?s=y)  
+  San Antonio, TX · Summer 2027
+- **Capital Blue Cross**: [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx?s=y)  
+  Harrisburg, PA · Summer 2027
+- **Reyes Coca-Cola Bottling**: [Data Science Intern 🛂](https://go.vansh.nyc/1Te?s=y)  
+  Niles, IL · Summer 2027
+- **TikTok**: [Product Operations Project Intern - Search Model Data - 2027 Start - Project Intern - TikTok AI Data Service and Operations - 2027 Start](https://www.tiktok.com)  
+  San Francisco, CA
+- **General Motors**: [2027 Summer Intern - AI Acceleration Engineering](https://www.gm.com)  
+  Warren, MI
+- +16 more in `data/new_today.csv`
