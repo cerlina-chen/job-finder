@@ -1,69 +1,69 @@
-# New since last run · 2026-12-10
+# New since last run · 2026-12-11
 
-139 new · 3970 relevant roles tracked in total
+104 new · 3979 relevant roles tracked in total
 
-## Software (74)
-- **Mercury**: [Software Engineer Intern](https://job-boards.greenhouse.io/mercury/jobs/6284031004)  
-  SF; NYC · Summer 2027 · posted 2026-12-08
-- **GEICO**: [TDP Software and AI Intern](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024)  
-  Palo Alto, CA; NYC; Bethesda, MD · Summer 2027 · posted 2026-12-08
-- **Mercury**: [Software Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/mercury/jobs/6284031004)  
-  New York, NY or San Francisco, CA · Summer 2027 · posted 2026-12-08
-- **Octaura**: [Security Engineering Intern](https://go.vansh.nyc/1VZ?s=y)  
+## Software (43)
+- **Winklevoss Capital**: [Software Engineer Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true)  
+  NYC · Summer 2027 · posted 2026-12-10
+- **Winklevoss Capital**: [Software Engineering Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28)  
+  New York City · Summer 2027 · posted 2026-12-10
+- **Planet Labs**: [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489)  
+  SF · Summer 2027 · posted 2026-12-11
+- **Johnson Controls**: [Software Engineer Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196)  
+  Glendale, WI · Summer 2027 · posted 2026-12-10
+- **Draper**: [Software Engineering Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1)  
+  Cambridge, MA · Summer 2027 · posted 2026-12-10
+- **Motorola Solutions**: [Embedded Software Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553)  
+  Schaumburg, IL · Summer 2027 · posted 2026-12-10
+- **Universal Health Services**: [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us)  
+  King of Prussia, PA · Summer 2027 · posted 2026-12-10
+- **Smartsheet**: [Software Engineer Intern - Resource Management Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930)  
+  Bellevue, WA · Summer 2027 · posted 2026-12-10
+- **Samsung Research America**: [Software Engineer Intern - Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002)  
+  Mountain View, CA · Summer 2027 · posted 2026-12-10
+- **John Deere**: [Student Data Science and Engineering Intern - Data Science and Engineering](https://johndeere.eightfold.ai/careers/job/137484901046)  
+  Urbandale, IA; Ames, IA · posted 2026-12-10
+- **Southwest Power Pool**: [IT Corporate Applications Internship - Programmer/Developer](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0)  
+  Little Rock, AR · Summer 2027 · posted 2026-12-10
+- **ABB**: [Computer Engineering Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883)  
+  Greenville, SC · Summer 2027 · posted 2026-12-10
+- **Hyundai Motor Company**: [ADAS Perception & Machine Learning Engineering Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors)  
+  Superior Township, MI · Summer 2027 · posted 2026-12-10
+- **Bosch Home Comfort**: [Motorsport Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166537239)  
+  Farmington Hills, MI · posted 2026-12-10
+- **AeroVironment**: [Software Quality Assurance Engineering Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586)  
+  Melbourne, FL · Summer 2027 · posted 2026-12-10
+- +28 more in `data/new_today.csv`
+
+## Data (61)
+- **Genentech**: [Agentic AI Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324)  
+  NYC · Summer 2027 · posted 2026-12-10
+- **BioMarin**: [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false)  
+  Remote in USA · Summer 2027 · posted 2026-12-11
+- **Zebra Technologies**: [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648)  
+  Holtsville, NY · Summer 2027 · posted 2026-12-10
+- **Ascension**: [Data Science Intern](https://jobs.ascension.org/us/en/job/38800)  
+  Remote in USA · posted 2026-12-10
+- **Ancestry**: [Applied AI Science Co-op - Agentic Personalization](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511)  
+  Remote in USA · Spring 2027 · posted 2026-12-10
+- **Emerson Collective**: [Summer Intern, Technology: CRM AI Enablement](https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9)  
+  New York, NY · Summer 2027 · posted 2026-11-19
+- **Lockheed Martin**: [AI Intern, IT Health Digital Solutions](https://go.vansh.nyc/1WM?s=y)  
+  6 locations  Fort Worth, TX Orlando, FL Owego, NY Littleton, · Summer 2027
+- **Emerson Collective**: [Technology Intern, CRM AI Enablement](https://go.vansh.nyc/1WJ?s=y)  
   New York, NY · Summer 2027
-- **Emerson Electric**: [Cloud Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995)  
-  Austin, TX · posted 2026-12-09
-- **Schneider Electric**: [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us)  
-  Cedar Rapids, IA · Summer 2027 · posted 2026-12-09
-- **QTS**: [Software Product Development Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684)  
-  Ashburn, VA · Summer 2027 · posted 2026-12-09
-- **Systems Planning and Analysis**: [Full Stack AI Developer Intern](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us)  
-  Alexandria, VA · posted 2026-12-09
-- **Hypercubic**: [Software Engineer Intern - Backend](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true)  
-  SF · posted 2026-12-09
-- **Roche**: [RDS Sequencing Network Intern - Sequencing Software Chapter](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253)  
-  Santa Clara, CA · Summer 2027 · posted 2026-12-09
-- **Motorola Solutions**: [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567)  
-  Plantation, FL · Summer 2027 · posted 2026-12-09
-- **Renesas Electronics**: [Reliability Stress Lab Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190)  
-  Palm Bay, FL · Summer 2027 · posted 2026-12-09
-- **Renesas Electronics**: [Failure Analysis Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909)  
-  Palm Bay, FL · Summer 2027 · posted 2026-12-09
-- **M.C. Dean**: [Software Engineer Intern](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us)  
-  Tysons, VA · posted 2026-12-09
-- **Forward Networks**: [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003)  
-  Santa Clara, CA · Summer 2027 · posted 2026-12-09
-- +59 more in `data/new_today.csv`
-
-## Data (65)
-- **AstraZeneca**: [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232)  
-  Cambridge, MA · Summer 2027 · posted 2026-12-09
-- **EPRI**: [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209)  
-  Remote in USA; Charlotte, NC · Summer 2027 · posted 2026-12-09
-- **Ascension**: [Technology Analyst Intern](https://jobs.ascension.org/us/en/job/33927)  
-  Remote in USA · posted 2026-12-09
-- **iCapital Network**: [AI Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002)  
-  NYC · Summer 2027 · posted 2026-12-09
-- **Bayesian Health**: [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true)  
-  Remote in USA · Summer 2027 · posted 2026-12-09
-- **iCapital Network**: [AI - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002)  
-  New York, New York, United States · Summer 2027 · posted 2026-12-09
-- **Absci**: [AI Research Intern - Antibody Design](https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true)  
-  NYC · Summer 2027 · posted 2026-12-08
-- **Raytheon**: [Engine Diagnostics Analytics and Data Engineer - Intern Summer 2027 - Onsite/Remote](https://www.rtx.com)  
-  Remote - East Hartford, CT · Summer 2027
-- **Samsung Research America**: [Machine Learning Research Engineer Intern - AI Agent Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002)  
-  Mountain View, CA · Summer 2027 · posted 2026-12-09
-- **Elevance Health**: [Graduate Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2)  
-  Richmond, VA · Summer 2027 · posted 2026-12-09
-- **Persona AI**: [Data Collection Engineer Intern](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true)  
-  Houston, TX · Spring 2027, Summer 2027, Fall 2027 · posted 2026-12-09
-- **Sanofi**: [Operational Excellence Digital Analytics Co-op](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1)  
-  Framingham, MA · Summer 2027 · posted 2026-12-09
-- **Lowes Foods Grocery Stores**: [Data Analytics Intern - Merchandising - Trend Development](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false)  
-  Winston-Salem, NC · posted 2026-12-09
-- **Lowes Foods Grocery Stores**: [Data Analytics & Analytics Intern](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false)  
-  Winston-Salem, NC · posted 2026-12-09
-- **Westinghouse Electric Company**: [Summer Intern - Reporting & Analytics](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors)  
-  Cranberry Township, PA · Summer 2027 · posted 2026-12-09
-- +50 more in `data/new_today.csv`
+- **Excellus BCBS**: [AI Engineering College Intern](https://go.vansh.nyc/1Xf?s=z)  
+  6 locations  Rochester, NY Buffalo, NY Utica, NY DeWitt, NY 
+- **ICONIQ Capital**: [AI - Summer 2027 Intern](http://www.iconiqcapital.com)  
+  New York City, NY · Summer 2027
+- **Lockheed Martin**: [AI Intern](https://www.lockheedmartin.com)  
+  Remote - Two, NJ
+- **Lucid Motors**: [ADAS Product Benchmarking & Analytics Intern](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007)  
+  Newark, CA · Summer 2027 · posted 2026-12-11
+- **KLA**: [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530)  
+  Ann Arbor, MI · Summer 2027 · posted 2026-12-10
+- **Menasha**: [Data Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535)  
+  Neenah, WI · Winter 2027, Summer 2027 · posted 2026-12-10
+- **Menasha**: [Data Analyst Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500)  
+  Neenah, WI · posted 2026-12-10
+- +46 more in `data/new_today.csv`
