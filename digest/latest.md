@@ -1,69 +1,57 @@
-# New since last run · 2026-12-12
+# New since last run · 2026-12-13
 
-85 new · 3988 relevant roles tracked in total
+24 new · 3978 relevant roles tracked in total
 
-## Software (48)
-- **Genius Sports**: [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003)  
-  NYC · Summer 2027 · posted 2026-12-11
-- **Rescale**: [Software Engineer Intern - Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true)  
-  Remote in USA · posted 2026-12-11
-- **Rescale**: [Intern - Software Engineer, Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f)  
-  Remote (United States); Remote · posted 2026-12-11
-- **Eulerity**: [Web Development Engineer Intern](https://go.vansh.nyc/1Yp?s=z)  
-  New York, NY
-- **Smartsheet**: [Software Engineer Intern - AI Experience Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285)  
-  Bellevue, WA · Summer 2027 · posted 2026-12-11
-- **T-Mobile**: [Fintech Platforms Software Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594)  
-  Frisco, TX · Summer 2027 · posted 2026-12-11
-- **APEX Analytix**: [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a)  
-  Greensboro, NC · Summer 2027 · posted 2026-12-11
-- **ASML**: [EUV Software Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439)  
-  San Diego, CA · posted 2026-12-11
-- **Space Kinetic**: [Software Engineering Development Program Intern - 3 Months - Path to Hire](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008)  
-  El Segundo, CA · Summer 2027 · posted 2026-12-11
-- **Space Kinetic**: [Software Engineer Intern - Firmware - Engineering Development Program](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008)  
-  El Segundo, CA · Summer 2027 · posted 2026-12-11
-- **Western Governors University**: [Software Product Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378)  
-  Salt Lake City, UT · posted 2026-12-11
-- **General Dynamics Information Technology**: [Artificial Intelligence / Software Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1)  
-  Sterling, VA · Summer 2027 · posted 2026-12-11
-- **Rocket Lab Corporation**: [Flight Software Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003)  
-  Long Beach, CA · Summer 2027 · posted 2026-12-11
-- **CarMax**: [Software Engineer Intern - HR Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462)  
-  Richmond, VA · posted 2026-12-11
-- **CarMax**: [Software Engineer Intern - Pay Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446)  
-  Richmond, VA · posted 2026-12-11
-- +33 more in `data/new_today.csv`
+## Sophomore & early programs (9)
+- **IMC Trading**: [2027 Launchpad — Software Engineer Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028–July 2029; CS, engineering or](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101)  
+  Discovery Program · deadline No deadline published
+- **Susquehanna**: [Discovery Programme: Macro Analyst, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineering; Invitation-Only Mu](https://careers.sig.com/jobs/13862?lang=en-us)  
+  Discovery Programme · deadline No deadline published
+- **UNCF / Colgate-Palmolive**: [Inspire Our Future Scholars Program (2026–2027 Application, Current Sophomores)](https://opportunities.uncf.org/s/program-landing-page?id=a2iVJ00000j0NCPYA2)  
+  Up to $5,000 in sophomore year, $7,000 in junior year and $8
+- **PwC UK**: [Women in Business — Engineering, Data Science and Analytics, Spring 2027 (First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Three-Day In-Office Programme](https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026138EXTERNALENUK)  
+  Insight Programme · deadline No deadline published; applications currently open
+- **PwC UK**: [Women in Business — Technology Consulting, Spring 2027 (First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Three-Day In-Office Programme) — Deadline: No d](https://jobs.pwc.co.uk/earlycareers/uk/en/hvhapply?jobSeqNo=PUDPUNUKEC2026139EXTERNALENUK)  
+  Insight Programme · deadline No deadline published; applications currently open
+- **HSBC UK**: [Sheffield Tech Insight Programme (2027) — Deadline: December 18, 2026 (rolling review; may close early)](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/)  
+  Two-day in-person engineering/technology insight programme a · closing soon · deadline December 18, 2026
+- **HSBC UK**: [Women in Technology (Women who code) Insight Programme — Sheffield, 2027 — Deadline: December 18, 2026 (rolling review; may close early)](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Women-in-Technology-Women-who-code-Insight-Programme-S1-4NB/1376922757/)  
+  Two-day in-person technology insight programme at HSBC's She · closing soon · deadline December 18, 2026
+- **Coaction Specialty Insurance**: [Summer Externship Program 2027 (Current college sophomores on track to graduate May 2029; 3.0+ GPA; two-day onsite introduction to property & casualty insurance, June 15–16, 2027 —](https://coaction.wd1.myworkdayjobs.com/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013)  
+  Externship · deadline No deadline published
+- **Maven Securities**: [Women in Technology Spring Week 2027 — Deadline: No deadline published (live application)](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8230037)  
+  One-week unpaid technology insight week at a proprietary tra · deadline No deadline published
 
-## Data (37)
-- **The Clearing House**: [Data & AI Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251)  
-  Winston-Salem, NC; NYC · Summer 2027 · posted 2026-12-11
-- **Cotiviti**: [Generative AI/Agentic AI/Research Intern](https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false)  
-  Remote in USA · posted 2026-11-05
-- **TikTok**: [Machine Learning Engineer Project Intern - Global Monetization Product and Technology](https://lifeattiktok.com/search/7716921021072296245)  
-  San Jose, CA · Summer 2027 · posted 2026-12-11
-- **TikTok**: [Machine Learning Engineer Intern - TikTok Privacy and Security](https://lifeattiktok.com/search/7717552744619428101)  
-  San Jose, CA · Summer 2027 · posted 2026-12-11
-- **Atlas Copco Group**: [Applications Engineer Intern - AI](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors)  
-  Houston, TX · posted 2026-12-11
-- **Atlas Copco Group**: [Business Intelligence Intern](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors)  
-  Rock Hill, SC · posted 2026-12-11
-- **Komatsu**: [Data Science Intern](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors)  
-  Warrendale, PA · posted 2026-12-11
-- **Allianz**: [AIM Hedging Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors)  
-  Minneapolis, MN · Summer 2027 · posted 2026-12-11
-- **Allianz**: [Performance Analyst Intern](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors)  
-  Richmond, VA · Summer 2027 · posted 2026-12-11
-- **Allianz**: [Graduate Data Science Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors)  
-  Minneapolis, MN · Summer 2027 · posted 2026-12-11
-- **Allianz**: [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors)  
-  Minneapolis, MN · Summer 2027 · posted 2026-12-11
-- **Allianz**: [Data Science Intern](https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors)  
-  Richmond, VA · Summer 2027 · posted 2026-12-11
-- **Synopsys**: [Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20082)  
-  Sunnyvale, CA · Summer 2027 · posted 2026-12-11
-- **Genentech**: [Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185)  
-  South SF · Summer 2027 · posted 2026-12-11
-- **CME Group**: [Applied AI Research Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121)  
-  Chicago, IL · Summer 2027, Fall 2027, Spring 2028 · posted 2026-12-11
-- +22 more in `data/new_today.csv`
+## Software (6)
+- **Oracle**: [Intern Conversion - Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768)  
+  United States · posted 2026-12-12
+- **Oracle**: [Intern Conversion - Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769)  
+  United States · posted 2026-12-12
+- **General Dynamics Mission Systems**: [Test Automation Engineering Intern](https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false)  
+  Scottsdale, AZ · posted 2026-12-09
+- **Echodyne**: [Summer Intern - Software Test Engineering](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006)  
+  Kirkland, WA · posted 2026-12-07
+- **WGU**: [Software Product Intern](https://go.vansh.nyc/1YP?s=y)  
+  Salt Lake City, UT · Summer 2027
+- **American Family Insurance**: [Summer 2027 Intern - Software Engineering - Hybrid](https://www.amfam.com)  
+  Madison, WI +1 · Summer 2027
+
+## Data (9)
+- **Tiffany & Co.**: [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207)  
+  NYC · posted 2026-12-12
+- **City of New York**: [Business Analyst Intern, QA College Aide](https://go.vansh.nyc/1YJ?s=y)  
+  New York, NY · Summer 2027
+- **Rivian**: [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com)  
+  Champaign, IL
+- **TikTok**: [Machine Learning Engineer - Intern - TikTok Privacy and Security - 2027 Start](https://www.tiktok.com)  
+  San Jose, CA
+- **TikTok**: [Machine Learning Engineer - Project Intern - Global Monetization Product and Technology - 2027 Start](https://www.tiktok.com)  
+  San Jose, CA
+- **TikTok**: [Eco & Social Creation - Project Intern - TikTok AI Data Service and Operations - 2027 Start](https://www.tiktok.com)  
+  San Jose, CA
+- **TikTok**: [Product Operations - Project Intern - TikTok AI Data Service and Operations - 2027 Start](https://www.tiktok.com)  
+  San Jose, CA
+- **TikTok**: [Partnership Management - Project Intern - TikTok AI Data Service and Operations - 2027 Start](https://www.tiktok.com)  
+  San Jose, CA
+- **Lanteris Space**: [Intern - Data Analytics and Automation](https://www.lanterisspace.com/)  
+  Palo Alto, CA
