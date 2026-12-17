@@ -1,69 +1,69 @@
-# New since last run · 2026-12-16
+# New since last run · 2026-12-17
 
-45 new · 4022 relevant roles tracked in total
+77 new · 4056 relevant roles tracked in total
 
-## Software (18)
-- **Businessolver**: [Software Engineering Internship - Java - Work-from-Home](https://businessolver.com/)  
-  Remote - USA
-- **Motorola Solutions**: [Software Development Intern - Summer 2027 Internship](https://www.motorolasolutions.com)  
-  Remote - Utah, USA · Summer 2027
-- **Arthrex**: [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors)  
-  Naples, FL · Summer 2027 · posted 2026-12-16
-- **Synopsys**: [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028)  
-  Sunnyvale, CA · Summer 2027 · posted 2026-12-16
-- **Nightwing Intelligence Solutions**: [Software Developer Intern/Co-op](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348)  
-  Huntsville, AL · Summer 2027 · posted 2026-12-16
-- **TikTok**: [Software Engineer Intern - Video-on-Demand Algorithm](https://lifeattiktok.com/search/7670281449669790005)  
+## Software (44)
+- **Tesla**: [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239)  
+  Palo Alto, CA · Summer 2027 · posted 2026-12-17
+- **Tesla**: [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242)  
+  Bellevue, WA · Summer 2027 · posted 2026-12-17
+- **Apple**: [AIML Resident - Cellular Software AIML](https://jobs.apple.com/en-us/details/200700440)  
+  Sunnyvale, CA · Summer 2027 · posted 2026-12-17
+- **Handshake**: [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true)  
+  SF · Summer 2027 · posted 2026-12-17
+- **GreenLancer**: [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc)  
+  Detroit, MI · Summer 2027 · posted 2026-12-17
+- **Steelhead Technologies**: [Software Engineer Co-op](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0)  
+  Calumet, MI · posted 2026-12-17
+- **Honeywell**: [Full Stack Software Engineer Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306)  
+  Atlanta, GA · posted 2026-12-17
+- **NetraDyne**: [AI Research & Engineering Intern](https://www.netradyne.com/company/careers?gh_jid=4763270005)  
+  San Diego, CA · posted 2026-12-16
+- **Schneider Electric**: [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us)  
+  Irvine, CA · Summer 2027 · posted 2026-12-16
+- **Anduril**: [Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007)  
+  Washington, DC · Summer 2027 · posted 2026-12-16
+- **Figure**: [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736969006)  
   San Jose, CA · Summer 2027 · posted 2026-12-16
-- **Nightwing**: [Software Developer Co-op 🇺🇸](https://go.vansh.nyc/22H?s=y)  
-  Huntsville, AL · Summer 2027
-- **Mouser**: [ERP Software Engineer Intern](https://go.vansh.nyc/22A?s=y)  
-  Mansfield, TX · Summer 2027
-- **CohnReznick**: [Back-End Developer Intern 🇺🇸](https://go.vansh.nyc/22o?s=y)  
-  4 locations  Boca Raton, FL Jupiter, FL Miami, FL Sunrise, F · Summer 2027
-- **CohnReznick**: [Front-End Developer Intern 🇺🇸](https://go.vansh.nyc/22p?s=y)  
-  Austin, TX Dallas, TX · Summer 2027
-- **B. Braun Group**: [Software Engineering Intern, Active Devices Pump](https://go.vansh.nyc/22E?s=y)  
-  Allentown, PA · Summer 2027
-- **NVIDIA**: [Developer Relations Intern - Physical AI - Summer 2027](https://www.nvidia.com)  
-  Santa Clara, CA · Summer 2027
-- **Air Space Intelligence**: [Software Engineer Intern - Summer '27](https://airspace-intelligence.com)  
-  Boston, MA
-- **Collaborative Robotics**: [SWE Intern - Platform](https://co.bot)  
-  Santa Clara, CA
-- **CACI**: [Application Developer Intern - Summer 2027](https://www.caci.com)  
-  King George, VA · Summer 2027
-- +3 more in `data/new_today.csv`
-
-## Data (27)
-- **Genentech**: [2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure](https://www.gene.com/)  
-  South San Francisco, CA
-- **CareSource**: [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126)  
-  Remote in USA · Summer 2027 · posted 2026-12-16
-- **Port Authority NY NJ**: [Summer Intern - Data Analytics & Digital Products](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false)  
-  NYC · Summer 2027 · posted 2026-12-16
-- **Port Authority NY NJ**: [Data Analytics and Digital Products Intern](https://go.vansh.nyc/22U?s=y)  
-  New York, NY · Summer 2027
-- **Lockheed Martin**: [Data Engineer Intern](https://go.vansh.nyc/22J?s=y)  
-  Remote United States · Summer 2027
-- **Vertex**: [AI & Automation Intern - People + Culture](https://www.vertexinc.com/)  
-  Remote - USA
-- **T-Mobile**: [AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135)  
+- **TerraPower**: [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009)  
   Bellevue, WA · Summer 2027 · posted 2026-12-16
-- **Genentech**: [2027 Summer Intern - AI Biology & Translation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999)  
-  South SF · Summer 2027 · posted 2026-12-16
-- **Microsoft**: [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312)  
-  Redmond, WA · posted 2026-12-16
-- **CrowdStrike**: [Marketing and Analytics Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600)  
-  Redmond, WA; Sunnyvale, CA · Summer 2027 · posted 2026-12-16
-- **UTA**: [Data Reporting and Analytics Intern](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820)  
-  Salt Lake City, UT · posted 2026-12-16
-- **The Wonderful Company**: [Corporate Social Responsibility Intern - Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518)  
-  Shafter, CA; LA · Summer 2027 · posted 2026-12-16
-- **Nokia**: [Machine Learning & AI Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732)  
-  New Providence, NJ · Summer 2027 · posted 2026-12-16
-- **Barracuda Networks**: [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false)  
-  Campbell, CA · Summer 2027 · posted 2026-12-16
-- **The Wonderful Company**: [CSR Intern, Health and Wellness Data and Analytics](https://go.vansh.nyc/22O?s=y)  
-  Los Angeles, CA · Summer 2027
-- +12 more in `data/new_today.csv`
+- **ASML**: [Engineering Intern - Data Science & Computer Vision](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)  
+  San Diego, CA · posted 2026-12-16
+- **Smartsheet**: [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149)  
+  Bellevue, WA · Summer 2027 · posted 2026-12-16
+- **Applied Materials**: [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961)  
+  Santa Clara, CA · Summer 2027 · posted 2026-12-16
+- +29 more in `data/new_today.csv`
+
+## Data (33)
+- **University of Phoenix**: [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122)  
+  Remote in USA · Summer 2027 · posted 2026-12-17
+- **Equitable Holdings**: [Marketing Insights & Analytics Intern](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ)  
+  NYC · Summer 2027 · posted 2026-12-17
+- **Port Authority NY NJ**: [Summer Intern - Data Analytics & Business Intelligence](https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false)  
+  NYC · Summer 2027 · posted 2026-12-16
+- **CVS Health**: [Data Engineer Intern](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224)  
+  Hartford, CT; NYC; Woonsocket, RI; Wellesley, MA · posted 2026-12-14
+- **Port Authority NY NJ**: [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/23l?s=y)  
+  New York, NY · Summer 2027
+- **Port Authority NY NJ**: [Data Analytics and Business Intelligence Intern](https://go.vansh.nyc/236?s=y)  
+  New York, NY · Summer 2027
+- **McGraw Hill**: [Data Scientist Intern](https://www.mheducation.com)  
+  Remote - USA
+- **WPS Health Solutions**: [Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc)  
+  Madison, WI · Summer 2027 · posted 2026-12-17
+- **Apple**: [AI/ML Resident - Human Centered Machine Learning](https://jobs.apple.com/en-us/details/200700397)  
+  Pittsburgh, PA · Summer 2027 · posted 2026-12-17
+- **Apple**: [AIML Resident - Proactive AI](https://jobs.apple.com/en-us/details/200700423)  
+  Cupertino, CA · Summer 2027 · posted 2026-12-17
+- **Apple**: [AI/ML Resident - Machine Intelligence Neural Design](https://jobs.apple.com/en-us/details/200700015)  
+  Cupertino, CA · Summer 2027 · posted 2026-12-17
+- **Apple**: [AI/ML Resident - Multimodal Intelligence](https://jobs.apple.com/en-us/details/200700448)  
+  Cupertino, CA · Summer 2027 · posted 2026-12-17
+- **Amazon**: [Data Scientist Intern](https://amazon.jobs/en/jobs/10631567/data-scientist)  
+  Seattle, WA · posted 2026-12-17
+- **State Street**: [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496)  
+  Boston, MA · Summer 2027 · posted 2026-12-17
+- **Humana**: [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906)  
+  Ohio · Summer 2027 · posted 2026-12-17
+- +18 more in `data/new_today.csv`
