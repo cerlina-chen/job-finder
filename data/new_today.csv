@@ -1,78 +1,93 @@
 section,company,title,terms,location,posted,note,sources,url
-Software,Tesla,Software Engineer Intern - Service Engineering Toolbox Team,Summer 2027,"Palo Alto, CA",2026-12-17,,Simplify,https://www.tesla.com/careers/search/job/293239
-Software,Tesla,Machine Learning Software Engineer Intern - Information Security,Summer 2027,"Bellevue, WA",2026-12-17,,Simplify,https://www.tesla.com/careers/search/job/293242
-Software,Apple,AIML Resident - Cellular Software AIML,Summer 2027,"Sunnyvale, CA",2026-12-17,,Simplify,https://jobs.apple.com/en-us/details/200700440
-Software,Handshake,Software Engineer Intern,Summer 2027,SF,2026-12-17,,"Simplify, vanshb03, zshah101",https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true
-Software,GreenLancer,Software Engineer Intern - Summer 2027 Internship,Summer 2027,"Detroit, MI",2026-12-17,,"Simplify, zshah101",https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc
-Software,Steelhead Technologies,Software Engineer Co-op,,"Calumet, MI",2026-12-17,,Simplify,https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0
-Software,Honeywell,Full Stack Software Engineer Co-op,,"Atlanta, GA",2026-12-17,,Simplify,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306
-Software,NetraDyne,AI Research & Engineering Intern,,"San Diego, CA",2026-12-16,,Simplify,https://www.netradyne.com/company/careers?gh_jid=4763270005
-Software,Schneider Electric,Software Engineer Intern,Summer 2027,"Irvine, CA",2026-12-16,,"Simplify, vanshb03",https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us
-Software,Anduril,Software Engineer Intern - Connected Warfare,Summer 2027,"Washington, DC",2026-12-16,,"Simplify, vanshb03",https://boards.greenhouse.io/andurilindustries/jobs/5275839007
-Software,Figure,Embedded Software Engineer Intern,Summer 2027,"San Jose, CA",2026-12-16,,Simplify,https://job-boards.greenhouse.io/figureai/jobs/4736969006
-Software,TerraPower,AI Developer Intern,Summer 2027,"Bellevue, WA",2026-12-16,,"Simplify, vanshb03, zshah101",https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009
-Software,ASML,Engineering Intern - Data Science & Computer Vision,,"San Diego, CA",2026-12-16,,Simplify,https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796
-Software,Smartsheet,"Software Engineer Intern - Create, Onboarding & Learning Team",Summer 2027,"Bellevue, WA",2026-12-16,,"Simplify, vanshb03",https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149
-Software,Applied Materials,AI/Machine Learning Engineering Intern,Summer 2027,"Santa Clara, CA",2026-12-16,,Simplify,https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961
-Software,Anduril,2027 Software Engineer Intern - Connected Warfare,Summer 2027,"Washington, District of Columbia, United States",2026-12-16,,zshah101,https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007
-Software,Figure,Developer Productivity Intern [Summer 2027],Summer 2027,"San Jose, CA",2026-12-16,,zshah101,https://job-boards.greenhouse.io/figureai/jobs/4736955006
-Software,Figure,Embedded Software Engineering Intern [Summer 2027],Summer 2027,"San Jose, CA",2026-12-16,,zshah101,https://job-boards.greenhouse.io/figureai/jobs/4736969006
-Software,Smartsheet,"Software Engineering Internship - Create, Onboarding & Learning Team",Summer 2027,"Bellevue, WA, USA",2026-12-16,,zshah101,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149
-Software,HP Inc.,Personal Systems Engineering Intern,Summer 2027,"Spring, TX",2026-11-23,,Simplify,https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404
-Software,Rivian,"Software Engineer Intern - AI Platform, Autonomy",Summer 2027,"Palo Alto, CA",2026-11-20,,Simplify,https://careers.rivian.com/jobs/37339?icims=1&lang=en-us
-Software,Rivian and Volkswagen Group Technologies,Software Engineer Intern - Vehicle Controls,Summer 2027,"Palo Alto, CA; Irvine, CA",2026-10-23,,Simplify,https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c/application?embed=true
-Software,Rivian and Volkswagen Group Technologies,Electromechanical Design Engineering Intern - Summer 2027,Summer 2027,"Palo Alto, CA; Irvine, CA",2026-10-23,,Simplify,https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true
-Software,Beta Technologies,Software – Controls & Autonomy Intern,Summer 2027,"South Burlington, VT",2026-09-30,,Simplify,https://job-boards.greenhouse.io/summer2027/jobs/4399941009
-Software,Qualcomm,Government Technologies Engineering Intern - Qgov,Summer 2027,"Boulder, CO; San Diego, CA",2026-09-18,,Simplify,https://qualcomm.eightfold.ai/careers/job/446720740540
-Software,Qualcomm,Machine Learning and Artificial Intelligence Engineering Intern,Summer 2027,"San Diego, CA",2026-09-18,,Simplify,https://qualcomm.eightfold.ai/careers/job/446720740525
-Software,Qualcomm,Embedded Engineering Intern - Interim Engineering Intern - SW,Summer 2027,"San Diego, CA",2026-09-18,,Simplify,https://qualcomm.eightfold.ai/careers/job/446720737089
-Software,Qualcomm,Software Engineer Intern,Summer 2027,"San Diego, CA",2026-09-18,,Simplify,https://qualcomm.eightfold.ai/careers/job/446720740529
-Software,HP Inc.,Software Intern,Summer 2027,"Austin, TX; Spring, TX; Fort Collins, CO",2026-08-21,,Simplify,https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1
-Software,HP Inc.,Enterprise Operations Software Intern,Summer 2027,"Spring, TX",2026-08-11,,Simplify,https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2
-Software,Clario,Software Engineer Intern,Summer 2027,"Menlo Park, CA",,,vanshb03,https://go.vansh.nyc/23x?s=y
-Software,PTC,Onshape Security Engineering Intern 🇺🇸,Summer 2027,"Boston, MA",,,vanshb03,https://go.vansh.nyc/23t?s=y
-Software,Figure AI,Embedded Software Engineering Intern,Summer 2027,"San Jose, CA",,,vanshb03,https://go.vansh.nyc/23e?s=y
-Software,NVIDIA,"Developer Relations Intern, Physical AI",Summer 2027,"Santa Clara, CA",,,vanshb03,https://go.vansh.nyc/23v?s=y
-Software,Smartsheet,"Software Engineering Intern, AI Experience Team",Summer 2027,"Bellevue, WA",,,vanshb03,https://go.vansh.nyc/1Ym?s=y
-Software,Smartsheet,"Software Engineering Intern, Resource Management Team",Summer 2027,"Bellevue, WA",,,vanshb03,https://go.vansh.nyc/1X9?s=y
-Software,Smartsheet,"Software Engineering Intern, Agent Engineering",Summer 2027,"Bellevue, WA",,,vanshb03,https://go.vansh.nyc/1Wc?s=y
-Software,Smartsheet,"Software Engineering Intern, Knowledge Graph",Summer 2027,"Bellevue, WA",,,vanshb03,https://go.vansh.nyc/1V5?s=y
-Software,Baxter International,Digital Applications Software Systems Intern,Summer 2027,"Raleigh, NC",,,vanshb03,https://go.vansh.nyc/23c?s=y
-Software,Collaborative Robotics,SWE Intern - Autonomy,,"Santa Clara, CA",,,speedyapply,https://co.bot
-Software,Collaborative Robotics,SWE Intern - Agentic Robotics - Graduate,,"Santa Clara, CA",,,speedyapply,https://co.bot
-Software,Nightwing,Software Developer Intern/Coop,,"Huntsville, AL",,,speedyapply,https://www.nightwing.us
-Software,Reliance Matrix,Software Engineering Co-Op,,"Philadelphia, PA",,,speedyapply,https://www.reliancematrix.com
-Software,T-Mobile,Summer 2027 AI Engineering Intern,Summer 2027,"Overland Park, KS",,,speedyapply,https://www.t-mobile.com
-Data,University of Phoenix,Data Engineer Intern,Summer 2027,Remote in USA,2026-12-17,,"Simplify, vanshb03",https://uop.avature.net/careers/JobDetail/26122
-Data,Equitable Holdings,Marketing Insights & Analytics Intern,Summer 2027,NYC,2026-12-17,,Simplify,https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ
-Data,Port Authority NY NJ,Summer Intern - Data Analytics & Business Intelligence,Summer 2027,NYC,2026-12-16,,Simplify,https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false
-Data,CVS Health,Data Engineer Intern,,"Hartford, CT; NYC; Woonsocket, RI; Wellesley, MA",2026-12-14,,Simplify,https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224
-Data,Port Authority NY NJ,Data Analytics & Business Intelligence Intern,Summer 2027,"New York, NY",,,vanshb03,https://go.vansh.nyc/23l?s=y
-Data,Port Authority NY NJ,Data Analytics and Business Intelligence Intern,Summer 2027,"New York, NY",,,vanshb03,https://go.vansh.nyc/236?s=y
-Data,McGraw Hill,Data Scientist Intern,,Remote - USA,,,speedyapply,https://www.mheducation.com
-Data,WPS Health Solutions,Data & AI Governance Analyst Intern,Summer 2027,"Madison, WI",2026-12-17,,Simplify,https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc
-Data,Apple,AI/ML Resident - Human Centered Machine Learning,Summer 2027,"Pittsburgh, PA",2026-12-17,,Simplify,https://jobs.apple.com/en-us/details/200700397
-Data,Apple,AIML Resident - Proactive AI,Summer 2027,"Cupertino, CA",2026-12-17,,Simplify,https://jobs.apple.com/en-us/details/200700423
-Data,Apple,AI/ML Resident - Machine Intelligence Neural Design,Summer 2027,"Cupertino, CA",2026-12-17,,Simplify,https://jobs.apple.com/en-us/details/200700015
-Data,Apple,AI/ML Resident - Multimodal Intelligence,Summer 2027,"Cupertino, CA",2026-12-17,,Simplify,https://jobs.apple.com/en-us/details/200700448
-Data,Amazon,Data Scientist Intern,,"Seattle, WA",2026-12-17,,Simplify,https://amazon.jobs/en/jobs/10631567/data-scientist
-Data,State Street,Product Intern - Data Intelligence,Summer 2027,"Boston, MA",2026-12-17,,Simplify,https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496
-Data,Humana,Supply Chain & Business Intelligence Intern,Summer 2027,Ohio,2026-12-17,,Simplify,https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906
-Data,Camping World,Junior AI Engineer Intern,Summer 2027,"Chicago, IL",2026-12-17,,Simplify,https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290
-Data,Global Partners,Data Engineer Intern,,"Newton, MA",2026-12-17,,Simplify,https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318
-Data,Planet Labs,Machine Learning & AI Intern,Summer 2027,SF,2026-12-16,,Simplify,https://job-boards.greenhouse.io/planetlabs/jobs/8458657
-Data,RLI,Data Scientist Intern,Summer 2027,"Peoria, IL",2026-12-16,,"Simplify, vanshb03",https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935
-Data,Red Bull,Data Analytics & CRM Intern - Data Analytics & CRM,Summer 2027,"Harrison, NJ",2026-12-16,,Simplify,https://jobs.smartrecruiters.com/RedBull/744000167524309
-Data,Genentech,Computational Sciences Center of Excellence Intern - Analytics and Workflows,Summer 2027,South SF,2026-12-16,,Simplify,https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040
-Data,Clorox,Data Analytics Intern,,"Spring Hill, KS",2026-12-16,,Simplify,https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283
-Data,Genentech,Data and Digital Catalysts Intern,Summer 2027,South SF,2026-12-16,,Simplify,https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043
-Data,Panasonic Holdings,Data Analytics and AI Intern - Cloud Applications,,"Newark, NJ",2026-12-16,,"Simplify, vanshb03",https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us
-Data,Planet,"Intern, Machine Learning & AI",Summer 2027,"San Francisco, CA",2026-12-16,,zshah101,https://job-boards.greenhouse.io/planetlabs/jobs/8458657
-Data,Nokia,Bell Labs Machine Learning & AI Intern,,United States,2026-12-16,,zshah101,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732
-Data,SharkNinja,Applied AI – Analytics & Data Science Intern,Summer 2027,"Miami, FL; Needham, MA",2026-09-17,,Simplify,https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006
-Data,StudyFetch,AI Research Assistant - Machine Learning & AI,,"Beverly Hills, CA",2026-08-20,,Simplify,https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a
-Data,Red Bull,Data Analytics & CRM Intern,Summer 2027,"Harrison, NJ",,,vanshb03,https://go.vansh.nyc/230?s=y
-Data,Smartsheet,Revenue Operations Analytics Intern,Summer 2027,"Bellevue, WA",,,vanshb03,https://go.vansh.nyc/22w?s=y
-Data,Institute for Building Technology and Safety,AI Customer Contact Testing Intern,Summer 2027,"Ashburn, VA",,,vanshb03,https://go.vansh.nyc/231?s=y
-Data,Veradigm,Client Success Analytics Intern,,"Raleigh, NC",,,vanshb03 off-season,https://go.vansh.nyc/23i?s=z
-Data,T-Mobile,Summer 2027 AI Product Innovation Internship,Summer 2027,"Bellevue, WA",,,speedyapply,https://www.t-mobile.com
+Software,Northrop Grumman,Embedded Software Engineer Intern,Summer 2027,"Buffalo, NY",2026-12-18,,"Simplify, vanshb03",https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765
+Software,Northrop Grumman,Software Digital Engineering Intern,Summer 2027,"Buffalo, NY",2026-12-18,,"Simplify, vanshb03",https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805
+Software,Prophet,Software Engineer Intern - AI Foundry & Digital Growth,,NYC,2026-12-17,,"Simplify, vanshb03, zshah101",https://job-boards.greenhouse.io/prophet/jobs/4765482005
+Software,Tesla,Mobile Applications Intern - Automated Diagnostics,Summer 2027,"Palo Alto, CA",2026-12-18,,Simplify,https://www.tesla.com/careers/search/job/292512
+Software,Tesla,"Software Engineer Intern - Module Infrastructure, Terafab",Summer 2027,"Austin, TX",2026-12-18,,Simplify,https://www.tesla.com/careers/search/job/293401
+Software,Tesla,Software Engineer Intern - Cell Data Engineering,Summer 2027,"Palo Alto, CA",2026-12-18,,Simplify,https://www.tesla.com/careers/search/job/293227
+Software,Lux Aeterna,Software Engineer Intern - Ground & Operations,Summer 2027,"Denver, CO",2026-12-18,,Simplify,https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations
+Software,Corsair,Software Engineer Intern: Web Platform,Summer 2027,"Milpitas, CA",2026-12-18,,Simplify,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067
+Software,Corsair,Software Engineer Intern,Summer 2027,"Milpitas, CA",2026-12-18,,Simplify,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069
+Software,Corsair,Software Engineering: Ecommerce Platform Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065
+Software,Corsair,Junior Front-End Developer Intern,Summer 2027,"Milpitas, CA",2026-12-18,,Simplify,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042
+Software,Copart,Software Engineer Intern - ERP,,"Dallas, TX",2026-12-18,,"Simplify, vanshb03",https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397
+Software,Boston Dynamics,Software Intern - Multiple Teams,Summer 2027,"Waltham, MA",2026-12-18,,Simplify,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1
+Software,GM Financial,Software Engineer Intern,Summer 2027,"Irving, TX",2026-12-18,,"Simplify, vanshb03",https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496
+Software,Corsair,Software Engineering Intern,Summer 2027,"Milpitas, CA, United States",2026-12-18,,"vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069
+Software,Corsair,Site Reliability Engineering Intern,Summer 2027,"Milpitas, CA, United States",2026-12-18,,"vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064
+Software,Corsair,Jr. Front-End Developer Intern,Summer 2027,"Milpitas, CA, United States",2026-12-18,,"vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042
+Software,Corsair,Software Engineering Intern: Web Platform,Summer 2027,"Milpitas, CA, United States",2026-12-18,,"vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067
+Software,Motorola Solutions,Android Platform Software Engineer Intern,Summer 2027,"Schaumburg, IL; Plantation, FL",2026-12-17,,"Simplify, vanshb03",https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365
+Software,Planet Labs,Radiometry Software Engineering Intern - Calibration & Validation,Summer 2027,SF,2026-12-17,,Simplify,https://job-boards.greenhouse.io/planetlabs/jobs/8496900
+Software,Monolithic Power Systems,iOS / iPadOS Engineer Intern,,"San Jose, CA",2026-12-17,,Simplify,https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190
+Software,Paccar,Software Development Intern,Summer 2027,"McKinney, TX",2026-12-17,,"Simplify, vanshb03",https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors
+Software,Schonfeld,Software Engineer Intern,Summer 2027,"Greenwich, CT",2026-12-17,,Simplify,https://job-boards.greenhouse.io/schonfeld/jobs/8498389
+Software,Dominion Energy,Data Platform Engineer Intern,Summer 2028; Summer 2029; Summer 2030,"Richmond, VA",2026-12-17,,"Simplify, vanshb03",https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors
+Software,Rocket Companies,Marketing Application Developer Intern,Summer 2027,"Detroit, MI",2026-12-17,,"Simplify, vanshb03",https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398
+Software,Planet,"Intern, Geometric Software Engineer",Summer 2027,"San Francisco, CA",2026-12-17,,zshah101,https://job-boards.greenhouse.io/planetlabs/jobs/8458485
+Software,Planet,"Intern, Radiometry Software Engineering - Calibration & Validation",Summer 2027,"San Francisco, CA",2026-12-17,,zshah101,https://job-boards.greenhouse.io/planetlabs/jobs/8496900
+Software,Schonfeld,2027 Software Engineering Intern,Summer 2027,"Greenwich, Connecticut, United States",2026-12-17,,zshah101,https://job-boards.greenhouse.io/schonfeld/jobs/8498389
+Software,Notion,"Software Engineering Intern, Full Stack (Summer 2027)",Summer 2027,"San Francisco, California",2026-11-06,,"Notion board, zshah101",https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413
+Software,Formlabsinternships,Print Pipeline Software Intern (Summer 2027),Summer 2027,"Somerville, MA",2026-09-28,,zshah101,https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362
+Software,Schonfeld,Software Engineering Intern,Summer 2027,"Greenwich, CT",,,vanshb03,https://go.vansh.nyc/23W?s=y
+Software,Planet,Geometric Software Engineer Intern,Summer 2027,"San Francisco, CA",,,vanshb03,https://go.vansh.nyc/23O?s=y
+Software,Planet,"Radiometry Software Engineering Intern, Calibration & Validation",Summer 2027,"San Francisco, CA",,,vanshb03,https://go.vansh.nyc/23M?s=y
+Software,"Monolithic Power Systems, Inc.",iOS / iPadOS Engineering Intern,Summer 2027,"San Jose, CA",,,vanshb03,https://go.vansh.nyc/23N?s=y
+Software,Mercedes-Benz in the UK,Software Developer Intern,Summer 2027,"San Jose, CA",,,vanshb03,https://go.vansh.nyc/24J?s=y
+Software,Corsair,"Software Engineering Intern, eCommerce Platform",Summer 2027,"Milpitas, CA",,,vanshb03,https://go.vansh.nyc/24t?s=y
+Software,Taleo Social Sourcing,Software Development Intern,Summer 2027,"Omaha, NE",,,vanshb03,https://go.vansh.nyc/23L?s=y
+Software,Koch,Data Engineering Intern,Summer 2027,United States,,,vanshb03,https://go.vansh.nyc/242?s=y
+Software,Antunes,Firmware Engineering Intern,Summer 2027,"Carol Stream, IL",,,vanshb03,https://go.vansh.nyc/23K?s=y
+Software,Matrix Absence Management,Software Engineering Co-op,,"Philadelphia, PA",,,vanshb03 off-season,https://go.vansh.nyc/23H?s=z
+Software,FightCamp,Developer Productivity Intern - Summer 2027,Summer 2027,"San Jose, CA",,,speedyapply,https://joinfightcamp.com
+Software,FightCamp,Embedded Software Engineering Intern - Summer 2027,Summer 2027,"San Jose, CA",,,speedyapply,https://joinfightcamp.com
+Software,Lockheed Martin,Software Engineer - Cyber - Intern,,"Hanover, MD",,,speedyapply,https://www.lockheedmartin.com
+Software,Collaborative Robotics,SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors,,"Santa Clara, CA",,,speedyapply,https://co.bot
+Software,Collaborative Robotics,SWE Intern - Agentic Robotics - Graduate Level,,"Santa Clara, CA",,,speedyapply,https://co.bot
+Software,Netradyne,AI Research & Engineering Intern-1,,"San Diego, CA",,,speedyapply,https://www.netradyne.com
+Data,Prosper Global,Geospatial Analytics & Mapping Intern,Winter 2027,Remote in USA,2026-12-18,,"Simplify, vanshb03 off-season",https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false
+Data,Sompo International Holdings,Data Governance Intern - Insurance Operations Team,,NYC,2026-12-18,,Simplify,https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820
+Data,NVIDIA,Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027,Summer 2027,"Remote - Santa Clara, CA +1",,,speedyapply,https://www.nvidia.com
+Data,NVIDIA,AI Factory Digital Twin Intern - Summer 2027,Summer 2027,"Remote - Santa Clara, CA +2",,,speedyapply,https://www.nvidia.com
+Data,CVS Health,Data Engineer - UG Intern Conversion,,"New York City, NY +3",,,speedyapply,https://www.cvshealth.com/
+Data,Roblox,Analytics Data Product Intern,,"San Mateo, CA",2026-12-18,,"Simplify, vanshb03",https://careers.roblox.com/jobs/8347779?gh_jid=8347779
+Data,Corsair,Data Scientist Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061
+Data,Barracuda Networks,Marketing Data Intern,Summer 2027,"Campbell, CA",2026-12-18,,Simplify,https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false
+Data,Corsair,AI & Automation Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068
+Data,Corsair,Systems Analytics Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047
+Data,Corsair,HR Data Analytics Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059
+Data,Corsair,AI Innovation Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03, zshah101",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043
+Data,Corsair,E-commerce Data Analytics Intern,Summer 2027,"Milpitas, CA",2026-12-18,,"Simplify, vanshb03",https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038
+Data,Continental Properties,Data Governance Intern,Summer 2027,"Menomonee Falls, WI",2026-12-18,,Simplify,https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699
+Data,Envita Solutions,Data Analyst Intern - Operations,,United States,2026-12-18,,Simplify,https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938
+Data,PODS,Marketing Analytics/Business Intelligence Intern,Summer 2027,"Clearwater, FL",2026-12-18,,Simplify,https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a
+Data,Medical Associates Clinic & Health Plans,IT AI Development Intern,Summer 2027,"Dubuque, IA",2026-12-18,,Simplify,https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false
+Data,Corsair,FP&A Data Scientist Intern,Summer 2027,"Milpitas, CA, United States",2026-12-18,,zshah101,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027
+Data,Skyworks,AI Engineering Co-op,Summer 2027,United States,2026-12-17,,Simplify,https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors
+Data,RTX,Networking and Machine Learning Research Intern,Summer 2027,"Cambridge, MA",2026-12-17,,"Simplify, vanshb03",https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566
+Data,Nokia,Applied AI/ML Research Solutions Intern,Summer 2027,"New Providence, NJ",2026-12-17,,Simplify,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941
+Data,Nokia,AI-RAN Systems Intern,Summer 2027,New Jersey,2026-12-17,,Simplify,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891
+Data,Kontoor Brands,Data Science Intern - Demand Planning,Summer 2027,"Greensboro, NC",2026-12-17,,"Simplify, vanshb03",https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011
+Data,Planet Labs,Edge AI Intern,Summer 2027,SF,2026-12-17,,Simplify,https://job-boards.greenhouse.io/planetlabs/jobs/8458821
+Data,Honeywell,Cybersecurity Data Engineering & AI/Analytics Intern,,"Charlotte, NC",2026-12-17,,"Simplify, vanshb03, zshah101",https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200
+Data,Lozier,Enterprise Analytics Intern,Summer 2027,"Omaha, NE",2026-12-17,,Simplify,https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420
+Data,Hitachi,Industrial VLM & Knowledge AI Intern,,"Novi, MI",2026-12-17,,Simplify,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118
+Data,Planet,"Intern, Edge AI",Summer 2027,"San Francisco, CA",2026-12-17,,zshah101,https://job-boards.greenhouse.io/planetlabs/jobs/8458821
+Data,Nokia,Bell Labs AI-RAN Systems Intern,Summer 2027,United States,2026-12-17,,zshah101,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891
+Data,Nokia,Bell Labs Applied AI/ML Research Solutions Intern,,United States,2026-12-17,,zshah101,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941
+Data,Roblox,[2027] Analytics Data Product Intern,,"San Mateo, CA, United States",2026-12-17,,Roblox board,https://careers.roblox.com/jobs/8347779?gh_jid=8347779
+Data,TerraPower,AI Analyst Intern,,"Bellevue, WA",2026-12-04,,zshah101,https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009
+Data,Takeda,Quality Systems & Data Analytics Intern,Summer 2027,"Hayden, MA",,,vanshb03,https://go.vansh.nyc/241?s=y
+Data,Dallas Mavericks,Business Analytics Intern,Summer 2027,"Dallas, TX",,,vanshb03,https://go.vansh.nyc/23I?s=y
+Data,Chiesi Farmaceutici,AI Analyst Intern,Summer 2027,"Cary, NC",,,vanshb03,https://go.vansh.nyc/23J?s=y
+Data,Teknor Apex Company,Analytics Engineer Co-op,,"Pawtucket, RI",,,vanshb03 off-season,https://go.vansh.nyc/24M?s=z
+Data,Pika,"Growth Analytics Intern, Applied AI",,"Palo Alto, CA",,,vanshb03 off-season,https://go.vansh.nyc/24l?s=z
+Data,Marmon Holdings,Data Engineering Co-op,,"Milwaukee, WI",,,vanshb03 off-season,https://go.vansh.nyc/24h?s=z
+Data,Independence Blue Cross,Sales Analytics & Reporting Analyst Co-op,,"Philadelphia, PA",,,vanshb03 off-season,https://go.vansh.nyc/23G?s=z
+Data,ING,Internship: AI adoption consultant,,"Waco, TX +1",,,speedyapply,https://www.ing.com/
+Data,Red Bull,2027 Internship - Summer - Data Analytics & CRM,,"Harrison, NJ",,,speedyapply,https://redbull.com/
+Data,Airbus,Short-term Internship - Support & Services Data Analyst,,"Grand Prairie, TX",,,speedyapply,https://www.airbus.com
+Data,ASML,Internship - Data Science & Computer Vision,,"San Diego, CA",,,speedyapply,https://www.asml.com
+Data,Genentech,2027 Summer Intern - Agentic AI & Digital Pathology,,"South San Francisco, CA",,,speedyapply,https://www.gene.com/
+Data,RLI,Data Scientist Intern - Peoria - IL - Summer 2027,Summer 2027,"Peoria, IL",,,speedyapply,https://www.rlicorp.com/
+Data,Takeda,2027 Summer Internship Program: Quality Systems & Data Analytics Intern,,"Mesa, AZ",,,speedyapply,https://www.takeda.com

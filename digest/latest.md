@@ -1,69 +1,69 @@
-# New since last run · 2026-12-17
+# New since last run · 2026-12-18
 
-77 new · 4056 relevant roles tracked in total
+92 new · 4071 relevant roles tracked in total
 
-## Software (44)
-- **Tesla**: [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-17
-- **Tesla**: [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242)  
-  Bellevue, WA · Summer 2027 · posted 2026-12-17
-- **Apple**: [AIML Resident - Cellular Software AIML](https://jobs.apple.com/en-us/details/200700440)  
-  Sunnyvale, CA · Summer 2027 · posted 2026-12-17
-- **Handshake**: [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true)  
-  SF · Summer 2027 · posted 2026-12-17
-- **GreenLancer**: [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc)  
-  Detroit, MI · Summer 2027 · posted 2026-12-17
-- **Steelhead Technologies**: [Software Engineer Co-op](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0)  
-  Calumet, MI · posted 2026-12-17
-- **Honeywell**: [Full Stack Software Engineer Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306)  
-  Atlanta, GA · posted 2026-12-17
-- **NetraDyne**: [AI Research & Engineering Intern](https://www.netradyne.com/company/careers?gh_jid=4763270005)  
-  San Diego, CA · posted 2026-12-16
-- **Schneider Electric**: [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us)  
-  Irvine, CA · Summer 2027 · posted 2026-12-16
-- **Anduril**: [Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007)  
-  Washington, DC · Summer 2027 · posted 2026-12-16
-- **Figure**: [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736969006)  
-  San Jose, CA · Summer 2027 · posted 2026-12-16
-- **TerraPower**: [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009)  
-  Bellevue, WA · Summer 2027 · posted 2026-12-16
-- **ASML**: [Engineering Intern - Data Science & Computer Vision](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)  
-  San Diego, CA · posted 2026-12-16
-- **Smartsheet**: [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149)  
-  Bellevue, WA · Summer 2027 · posted 2026-12-16
-- **Applied Materials**: [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961)  
-  Santa Clara, CA · Summer 2027 · posted 2026-12-16
-- +29 more in `data/new_today.csv`
+## Software (46)
+- **Northrop Grumman**: [Embedded Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765)  
+  Buffalo, NY · Summer 2027 · posted 2026-12-18
+- **Northrop Grumman**: [Software Digital Engineering Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805)  
+  Buffalo, NY · Summer 2027 · posted 2026-12-18
+- **Prophet**: [Software Engineer Intern - AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005)  
+  NYC · posted 2026-12-17
+- **Tesla**: [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512)  
+  Palo Alto, CA · Summer 2027 · posted 2026-12-18
+- **Tesla**: [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401)  
+  Austin, TX · Summer 2027 · posted 2026-12-18
+- **Tesla**: [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227)  
+  Palo Alto, CA · Summer 2027 · posted 2026-12-18
+- **Lux Aeterna**: [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations)  
+  Denver, CO · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Software Engineer Intern: Web Platform](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Software Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Software Engineering: Ecommerce Platform Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Copart**: [Software Engineer Intern - ERP](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397)  
+  Dallas, TX · posted 2026-12-18
+- **Boston Dynamics**: [Software Intern - Multiple Teams](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1)  
+  Waltham, MA · Summer 2027 · posted 2026-12-18
+- **GM Financial**: [Software Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496)  
+  Irving, TX · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Software Engineering Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069)  
+  Milpitas, CA, United States · Summer 2027 · posted 2026-12-18
+- +31 more in `data/new_today.csv`
 
-## Data (33)
-- **University of Phoenix**: [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122)  
-  Remote in USA · Summer 2027 · posted 2026-12-17
-- **Equitable Holdings**: [Marketing Insights & Analytics Intern](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ)  
-  NYC · Summer 2027 · posted 2026-12-17
-- **Port Authority NY NJ**: [Summer Intern - Data Analytics & Business Intelligence](https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false)  
-  NYC · Summer 2027 · posted 2026-12-16
-- **CVS Health**: [Data Engineer Intern](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224)  
-  Hartford, CT; NYC; Woonsocket, RI; Wellesley, MA · posted 2026-12-14
-- **Port Authority NY NJ**: [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/23l?s=y)  
-  New York, NY · Summer 2027
-- **Port Authority NY NJ**: [Data Analytics and Business Intelligence Intern](https://go.vansh.nyc/236?s=y)  
-  New York, NY · Summer 2027
-- **McGraw Hill**: [Data Scientist Intern](https://www.mheducation.com)  
-  Remote - USA
-- **WPS Health Solutions**: [Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc)  
-  Madison, WI · Summer 2027 · posted 2026-12-17
-- **Apple**: [AI/ML Resident - Human Centered Machine Learning](https://jobs.apple.com/en-us/details/200700397)  
-  Pittsburgh, PA · Summer 2027 · posted 2026-12-17
-- **Apple**: [AIML Resident - Proactive AI](https://jobs.apple.com/en-us/details/200700423)  
-  Cupertino, CA · Summer 2027 · posted 2026-12-17
-- **Apple**: [AI/ML Resident - Machine Intelligence Neural Design](https://jobs.apple.com/en-us/details/200700015)  
-  Cupertino, CA · Summer 2027 · posted 2026-12-17
-- **Apple**: [AI/ML Resident - Multimodal Intelligence](https://jobs.apple.com/en-us/details/200700448)  
-  Cupertino, CA · Summer 2027 · posted 2026-12-17
-- **Amazon**: [Data Scientist Intern](https://amazon.jobs/en/jobs/10631567/data-scientist)  
-  Seattle, WA · posted 2026-12-17
-- **State Street**: [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496)  
-  Boston, MA · Summer 2027 · posted 2026-12-17
-- **Humana**: [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906)  
-  Ohio · Summer 2027 · posted 2026-12-17
-- +18 more in `data/new_today.csv`
+## Data (46)
+- **Prosper Global**: [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false)  
+  Remote in USA · Winter 2027 · posted 2026-12-18
+- **Sompo International Holdings**: [Data Governance Intern - Insurance Operations Team](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820)  
+  NYC · posted 2026-12-18
+- **NVIDIA**: [Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027](https://www.nvidia.com)  
+  Remote - Santa Clara, CA +1 · Summer 2027
+- **NVIDIA**: [AI Factory Digital Twin Intern - Summer 2027](https://www.nvidia.com)  
+  Remote - Santa Clara, CA +2 · Summer 2027
+- **CVS Health**: [Data Engineer - UG Intern Conversion](https://www.cvshealth.com/)  
+  New York City, NY +3
+- **Roblox**: [Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779)  
+  San Mateo, CA · posted 2026-12-18
+- **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Barracuda Networks**: [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false)  
+  Campbell, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [HR Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Corsair**: [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038)  
+  Milpitas, CA · Summer 2027 · posted 2026-12-18
+- **Continental Properties**: [Data Governance Intern](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699)  
+  Menomonee Falls, WI · Summer 2027 · posted 2026-12-18
+- **Envita Solutions**: [Data Analyst Intern - Operations](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938)  
+  United States · posted 2026-12-18
+- +31 more in `data/new_today.csv`
