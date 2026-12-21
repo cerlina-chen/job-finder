@@ -1,27 +1,40 @@
 section,company,title,terms,location,posted,note,sources,url
-Software,Teleflex,Software Engineering Intern,Summer 2027,"Morrisville, NC",,,vanshb03,https://go.vansh.nyc/25V?s=y
-Software,Setpoint Medical Corporation,Software/Firmware Engineering Co-op,Summer 2027,"Valencia, CA",,,vanshb03,https://go.vansh.nyc/26b?s=y
-Software,Applied Visions & Software Design Solutions,Embedded Systems Engineering Intern 🇺🇸,Summer 2027,"Pittsburgh, PA",,,vanshb03,https://go.vansh.nyc/25U?s=y
-Software,Propio,AI Engineering Intern,Summer 2027,"Overland Park, KS",,,vanshb03,https://go.vansh.nyc/268?s=y
-Software,Milwaukee Bucks,Digital Platforms Developer Intern,,"Milwaukee, WI",,,speedyapply,https://www.nba.com/bucks
-Software,rubrik,Software Engineering Intern - Summer 2027,Summer 2027,"Palo Alto, CA",,,speedyapply,https://www.rubrik.com
-Software,Boston Dynamics,Software Intern - AI/ML — Logistics Robotics - Stretch Team,,"Post, TX",,,speedyapply,https://www.bostondynamics.com
-Software,Boston Dynamics,Software Intern - General Software - Logistics Robotics - Stretch Team,,"Post, TX",,,speedyapply,https://www.bostondynamics.com
-Software,Boston Dynamics,Software Intern - Controls — Logistics Robotics - Stretch Team,,"Post, TX",,,speedyapply,https://www.bostondynamics.com
-Software,Boston Dynamics,Software Intern - AI/ML — Logistics Robotics - Atlas Team,,"Post, TX",,,speedyapply,https://www.bostondynamics.com
-Software,Evolv Technologies Holdings,Front-End Software Engineering Intern - Summer 27',,"Waltham, MA",,,speedyapply,https://evolvtechnology.com/
-Software,Investure,Software Engineer Intern Summer 2027,Summer 2027,"Charlottesville, VA",,,speedyapply,https://investure.com
-Data,Unanet,AI Data Strategy Intern,Summer 2027,Remote United States,,,vanshb03,https://go.vansh.nyc/26h?s=y
-Data,Unanet,AI Builder Intern,Summer 2027,Remote United States,,,vanshb03,https://go.vansh.nyc/26g?s=y
-Data,Biogen,Intern - Real World Data Analytics,,Remote - USA,,,speedyapply,https://www.biogen.com/
-Data,Corbion,Data Lab Intern,Summer 2027,"Lenexa, KS",,,vanshb03,https://go.vansh.nyc/25Y?s=y
-Data,Atlas Oil,AI Projects Intern,Summer 2027,"Houston, TX",,,vanshb03,https://go.vansh.nyc/25X?s=y
-Data,Live Nation Entertainment,Strategy and Analytics Intern,,"Beverly Hills, CA",,,vanshb03 off-season,https://go.vansh.nyc/269?s=z
-Data,Acuity,Data and AI Intern,,"Atlanta, GA",,,vanshb03 off-season,https://go.vansh.nyc/266?s=z
-Data,Exowatt,Physical Systems & AI Spring Intern - Austin,,"Austin, TX +1",,,speedyapply,https://www.exowatt.com/
-Data,Accenture,AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27,,"Milwaukee, WI +28",,,speedyapply,https://www.accenture.com
-Data,Element Biosciences,AI Intern,,"San Diego, CA",,,speedyapply,http://www.elementbiosciences.com
-Data,Galderma,Galderma Summer 2027 Intern: Sales Capabilities Data Analyst,Summer 2027,"Boston, MA",,,speedyapply,https://www.galderma.com/
-Data,Learfield,Marketing Data & Analyst Intern,,"Irvine, CA",,,speedyapply,https://www.learfield.com/
-Data,Paciolan,Marketing Data & Analyst Intern,,"Irvine, CA",,,speedyapply,http://paciolan.com
-Data,Santander,2027 Data & Analytics Summer Intern,,"Boston, MA +1",,,speedyapply,https://www.santanderbank.com
+Software,Motional,Research Engineering Intern - Behaviors,Summer 2027,"Boston, MA; Pittsburgh, PA",2026-12-21,,Simplify,https://motional.com/open-positions/?gh_jid=8238532003#/8238532003
+Software,PURIS,Software Engineer Intern,,"Minneapolis, MN",2026-12-21,,"Simplify, vanshb03",https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029
+Software,New Western Acquisitions,Software Development Intern,,"Irving, TX",2026-12-21,,"Simplify, vanshb03",https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply
+Software,State Street,Software Engineer/AI Engineering Technology Intern,Winter 2027; Summer 2027,"Boston, MA; Quincy, MA",2026-12-21,,Simplify,https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460
+Software,Centerfield,Software Engineer Intern,,LA,2026-12-21,,"Simplify, vanshb03",https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true
+Software,Tesla,Embedded Software Engineer Intern,Summer 2027,"Palo Alto, CA",2026-12-21,,Simplify,https://www.tesla.com/careers/search/job/293546
+Software,Motional,"Research Engineering Intern - Actions, Motion Planning",Summer 2027,"Boston, MA; Pittsburgh, PA",2026-12-21,,Simplify,https://motional.com/open-positions/?gh_jid=8240164003#/8240164003
+Software,Baxter International,Embedded Software Intern - R&D,Summer 2027,"Raleigh, NC",2026-12-21,,Simplify,https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1
+Software,Baxter International,Research and Development Intern - Embedded Software,Summer 2027,"Round Lake, IL",2026-12-21,,Simplify,https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1
+Software,Centerfield,Software Engineer Intern (6-Month),,"Los Angeles, California",2026-12-21,,zshah101,https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb
+Software,ManTech,Computer Network Operations Developer Intern,Summer 2027,"Aurora, CO; San Antonio, TX; Hanover, MD; Herndon, VA",2026-09-16,,Simplify,https://mantech.avature.net/en_US/careers/JobDetail/66031
+Software,Siemens Digital Industries Software,Strategic Student Program Software Development Intern,Summer 2027,"Mason, OH",,,vanshb03,https://go.vansh.nyc/26v?s=y
+Software,Siemens Digital Industries Software,Strategic Student Program Software Engineering Intern,Summer 2027,"Costa Mesa, CA",,,vanshb03,https://go.vansh.nyc/26w?s=y
+Software,Siemens Digital Industries Software,Strategic Student Program AI Software Development Intern,Summer 2027,"Mason, OH",,,vanshb03,https://go.vansh.nyc/26x?s=y
+Software,Siemens Digital Industries Software,Strategic Student Program Infrastructure Security Software Engineering Intern,Summer 2027,"Huntsville, AL",,,vanshb03,https://go.vansh.nyc/26y?s=y
+Software,AbbVie,"Undergraduate Business Technology Solutions Intern, Data & Software Engineering",Summer 2027,"North Chicago, IL",,,vanshb03,https://go.vansh.nyc/26u?s=y
+Software,SetPoint Medical,Software/Firmware Engineering Internship/Co-Op,,"Valencia, CA",,,speedyapply,https://www.setpointmedical.com
+Data,Genentech,AI for Drug Discovery Intern - Small Molecule Team,Summer 2027,South SF,2026-12-21,,Simplify,https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1
+Data,Port Authority NY NJ,Business & Data Analytics Intern,Summer 2027,NYC,2026-12-21,,"Simplify, vanshb03",https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false
+Data,Saint-Gobain,Manufacturing Data & Business Intelligence Intern,Summer 2027,"New York, NY",,,vanshb03,https://go.vansh.nyc/26p?s=y
+Data,Applied Research Associates,Data Science Intern,,"Alexandria, VA",2026-12-21,,"Simplify, vanshb03",https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90
+Data,Motional,"Engineer Intern - Infrastructure, Data Foundry",Summer 2027,"Pittsburgh, PA",2026-12-21,,"Simplify, vanshb03",https://motional.com/open-positions/?gh_jid=8238599003#/8238599003
+Data,Paccar,Pricing & Sales Analytics Intern,Summer 2027,"Bellevue, WA",2026-12-21,,Simplify,https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors
+Data,Airbnb,Data Science Intern - Guest & Host,Summer 2027,SF,2026-12-21,,Simplify,https://careers.airbnb.com/positions/8506861?gh_jid=8506861
+Data,Genentech,AI Foundational Research Intern - Multiple Teams,Summer 2027,South SF,2026-12-21,,Simplify,https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1
+Data,Kelvion,People Analytics Intern,,"Catoosa, OK",2026-12-21,,Simplify,https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949
+Data,SportsMed Physical Therapy,Data & Reporting Analyst Intern,,"Glen Rock, NJ",2026-12-21,,"Simplify, vanshb03",https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply
+Data,Henry Ford Health,College Intern Data Analytics,Summer 2027,"Troy, MI",2026-12-21,,Simplify,https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686
+Data,GEICO,AI Applied Research & Machine Learning Intern,Summer 2027,"Palo Alto, CA",2026-12-21,,Simplify,https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025
+Data,Equipment & Controls,Data & AI Analytics Intern,Summer 2027,"Lawrence, PA",2026-09-21,,Simplify,https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062
+Data,Henry Ford Health,Data Analytics Intern,Summer 2027,"Troy, MI",,,vanshb03,https://go.vansh.nyc/26P?s=y
+Data,Insulet Corporation,Product Analytics Intern,Summer 2027,United States,,,vanshb03,https://go.vansh.nyc/26T?s=y
+Data,Spectrum Brands,AI & Automation Development Intern,Summer 2027,United States,,,vanshb03,https://go.vansh.nyc/26k?s=y
+Data,Indiana Department of Correction,"Governor's Intern, Office of Data and Analytics",Summer 2027,"Indianapolis, IN",,,vanshb03,https://go.vansh.nyc/26s?s=y
+Data,Chicago Transit Authority,Transportation Planning Analytics Intern,Summer 2027,"Chicago, IL",,,vanshb03,https://go.vansh.nyc/26r?s=y
+Data,Chicago Transit Authority,Transit Data Analyst Intern,Summer 2027,"Chicago, IL",,,vanshb03,https://go.vansh.nyc/26l?s=y
+Data,Chicago Transit Authority,Safety Computer Asset/Data Analysis Intern,Summer 2027,"Chicago, IL",,,vanshb03,https://go.vansh.nyc/26m?s=y
+Data,Chicago Transit Authority,Safety Data Analyst Intern,Summer 2027,"Chicago, IL",,,vanshb03,https://go.vansh.nyc/26n?s=y
+Data,Chicago Transit Authority,Project and Data Analytics Intern,Summer 2027,"Chicago, IL",,,vanshb03,https://go.vansh.nyc/26o?s=y
