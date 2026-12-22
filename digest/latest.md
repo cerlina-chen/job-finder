@@ -1,69 +1,73 @@
-# New since last run · 2026-12-21
+# New since last run · 2026-12-22
 
-39 new · 4074 relevant roles tracked in total
+50 new · 4080 relevant roles tracked in total
 
-## Software (17)
-- **Motional**: [Research Engineering Intern - Behaviors](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003)  
-  Boston, MA; Pittsburgh, PA · Summer 2027 · posted 2026-12-21
-- **PURIS**: [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029)  
-  Minneapolis, MN · posted 2026-12-21
-- **New Western Acquisitions**: [Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply)  
-  Irving, TX · posted 2026-12-21
-- **State Street**: [Software Engineer/AI Engineering Technology Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460)  
-  Boston, MA; Quincy, MA · Winter 2027, Summer 2027 · posted 2026-12-21
-- **Centerfield**: [Software Engineer Intern](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true)  
-  LA · posted 2026-12-21
-- **Tesla**: [Embedded Software Engineer Intern](https://www.tesla.com/careers/search/job/293546)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-21
-- **Motional**: [Research Engineering Intern - Actions, Motion Planning](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003)  
-  Boston, MA; Pittsburgh, PA · Summer 2027 · posted 2026-12-21
-- **Baxter International**: [Embedded Software Intern - R&D](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1)  
-  Raleigh, NC · Summer 2027 · posted 2026-12-21
-- **Baxter International**: [Research and Development Intern - Embedded Software](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1)  
-  Round Lake, IL · Summer 2027 · posted 2026-12-21
-- **Centerfield**: [Software Engineer Intern (6-Month)](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb)  
-  Los Angeles, California · posted 2026-12-21
-- **ManTech**: [Computer Network Operations Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/66031)  
-  Aurora, CO; San Antonio, TX; Hanover, MD; Herndon, VA · Summer 2027 · posted 2026-09-16
-- **Siemens Digital Industries Software**: [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v?s=y)  
-  Mason, OH · Summer 2027
-- **Siemens Digital Industries Software**: [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w?s=y)  
-  Costa Mesa, CA · Summer 2027
-- **Siemens Digital Industries Software**: [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x?s=y)  
-  Mason, OH · Summer 2027
-- **Siemens Digital Industries Software**: [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y?s=y)  
-  Huntsville, AL · Summer 2027
-- +2 more in `data/new_today.csv`
+## Sophomore & early programs (1)
+- **MLT (Management Leadership for Tomorrow)**: [Career Prep (Class of 2029) — Deadline: February 15, 2027 (11:59 PM EST) final; January 15, 2027 general deadline; SWE/Technology/Corporate Priority November 1, 2026](https://mlt.smapply.org/prog/careerprep2029_application/)  
+  20+ Month Career Development Program (Current Sophomores; Gr · deadline February 15, 2027
 
-## Data (22)
-- **Genentech**: [AI for Drug Discovery Intern - Small Molecule Team](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1)  
-  South SF · Summer 2027 · posted 2026-12-21
-- **Port Authority NY NJ**: [Business & Data Analytics Intern](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false)  
-  NYC · Summer 2027 · posted 2026-12-21
-- **Saint-Gobain**: [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p?s=y)  
-  New York, NY · Summer 2027
-- **Applied Research Associates**: [Data Science Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90)  
-  Alexandria, VA · posted 2026-12-21
-- **Motional**: [Engineer Intern - Infrastructure, Data Foundry](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003)  
-  Pittsburgh, PA · Summer 2027 · posted 2026-12-21
-- **Paccar**: [Pricing & Sales Analytics Intern](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors)  
-  Bellevue, WA · Summer 2027 · posted 2026-12-21
-- **Airbnb**: [Data Science Intern - Guest & Host](https://careers.airbnb.com/positions/8506861?gh_jid=8506861)  
-  SF · Summer 2027 · posted 2026-12-21
-- **Genentech**: [AI Foundational Research Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1)  
-  South SF · Summer 2027 · posted 2026-12-21
-- **Kelvion**: [People Analytics Intern](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949)  
-  Catoosa, OK · posted 2026-12-21
-- **SportsMed Physical Therapy**: [Data & Reporting Analyst Intern](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply)  
-  Glen Rock, NJ · posted 2026-12-21
-- **Henry Ford Health**: [College Intern Data Analytics](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686)  
-  Troy, MI · Summer 2027 · posted 2026-12-21
-- **GEICO**: [AI Applied Research & Machine Learning Intern](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-21
-- **Equipment & Controls**: [Data & AI Analytics Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062)  
-  Lawrence, PA · Summer 2027 · posted 2026-09-21
-- **Henry Ford Health**: [Data Analytics Intern](https://go.vansh.nyc/26P?s=y)  
-  Troy, MI · Summer 2027
-- **Insulet Corporation**: [Product Analytics Intern](https://go.vansh.nyc/26T?s=y)  
-  United States · Summer 2027
+## Software (22)
+- **Seagate Technology**: [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors)  
+  Bloomington, MN; Fremont, CA; Shakopee, MN; Remote in USA; L · Summer 2027 · posted 2026-12-22
+- **Rolls-Royce Motorcars**: [Digitalization Software Developer Intern](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors)  
+  Woodruff, SC · Summer 2027 · posted 2026-12-22
+- **Rolls-Royce Motorcars**: [Software Engineer Co-op - Data/AI](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors)  
+  Greenville, SC · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Embedded Software Engineering Intern](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors)  
+  Shakopee, MN; Longmont, CO · posted 2026-12-22
+- **Seagate Technology**: [AFM Software and Data Analytics Development Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors)  
+  United States · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Semiconductor Equipment Engineering Intern](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors)  
+  United States · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Engineering Intern - Technical Storage Product Analysis](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors)  
+  Shakopee, MN; Longmont, CO · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Physical Intelligence Engineering Intern](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors)  
+  Shakopee, MN · Summer 2027 · posted 2026-12-22
+- **Tesla**: [Software Engineer Intern - Integration Tools](https://www.tesla.com/careers/search/job/293543)  
+  Palo Alto, CA · Summer 2027 · posted 2026-12-22
+- **Bosch Home Comfort**: [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854)  
+  Sunnyvale, CA · posted 2026-12-22
+- **Bosch**: [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854)  
+  Sunnyvale, CA, United States · posted 2026-12-22
+- **Intuitive Surgical**: [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679)  
+  Sunnyvale, CA, United States · posted 2026-12-22
+- **Microchip Technology**: [Engineering Intern - Product Validation](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26)  
+  Chandler, AZ · posted 2026-12-21
+- **Bessemer Trust**: [Software Engineer Intern](https://myjobs.adp.com/bessemer/job/5001244571500)  
+  Woodbridge Township, NJ · Summer 2027 · posted 2026-12-21
+- **Element Biosciences**: [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004)  
+  San Diego, CA · Summer 2027 · posted 2026-12-21
 - +7 more in `data/new_today.csv`
+
+## Data (27)
+- **Ryder System**: [AI Intern](https://go.vansh.nyc/27a?s=y)  
+  Remote United States · Summer 2027
+- **Riddell**: [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081)  
+  Irving, TX · Summer 2027 · posted 2026-12-22
+- **Rolls-Royce Motorcars**: [Production Digitalization Intern - Data / Computer Science](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors)  
+  Woodruff, SC · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Ferroelectric Data Storage Modeling Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-(PhD)-MN/1460317900/?ats=successfactors)  
+  Minnesota · Summer 2027 · posted 2026-12-22
+- **Rolls-Royce Motorcars**: [Quality & Data Analytics Co-op](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors)  
+  Spartanburg, SC · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors)  
+  Shakopee, MN · Summer 2027 · posted 2026-12-22
+- **Seagate Technology**: [Generative AI & Machine Learning Engineer Intern](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors)  
+  United States · Summer 2027 · posted 2026-12-22
+- **Bosch Home Comfort**: [AI/ML: Foundation Models Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)  
+  Sunnyvale, CA · posted 2026-12-22
+- **Bosch**: [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399)  
+  Sunnyvale, CA, United States · posted 2026-12-22
+- **Entergy**: [Student Intern - Data Scientist/Engineering](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors)  
+  New Orleans, LA · Summer 2027 · posted 2026-12-21
+- **Nissan**: [Customer Loyalty Data Analytics Intern](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433)  
+  Franklin, TN · Summer 2027 · posted 2026-12-21
+- **Motional**: [Research Engineer Intern - Infrastructure, ML Evaluation](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003)  
+  Boston, MA; Pittsburgh, PA · posted 2026-12-21
+- **Synopsys**: [AI for Power and Ground Design Intern](https://synopsys.avature.net/careers/JobDetail/20154)  
+  Sunnyvale, CA · Summer 2027 · posted 2026-12-21
+- **Echo Neurotechnologies**: [Machine Learning Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009)  
+  SF · posted 2026-12-21
+- **NVIDIA**: [Treasury Accounting AI Solution Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589)  
+  Santa Clara, CA; United States · Summer 2027 · posted 2026-12-21
+- +12 more in `data/new_today.csv`
