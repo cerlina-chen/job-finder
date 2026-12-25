@@ -1,66 +1,73 @@
-# New since last run · 2026-12-24
+# New since last run · 2026-12-25
 
-48 new · 4064 relevant roles tracked in total
+69 new · 4102 relevant roles tracked in total
 
-## Software (14)
-- **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Guardant Health**: [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Summit Credit Union**: [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6)  
-  Cottage Grove, WI · Summer 2027 · posted 2026-12-24
-- **Neurocrine Biosciences**: [Clinical Solutions Data Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597)  
-  San Diego, CA · Summer 2027 · posted 2026-12-23
-- **Analog Devices**: [AI and Agentic Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126)  
-  San Jose, CA; Canada; United States · posted 2026-12-23
-- **Zions Bancorporation**: [Software Engineer Intern](https://go.vansh.nyc/28N?s=y)  
-  Midvale, UT · Summer 2027
-- **ByteDance**: [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L?s=y)  
-  San Jose, CA · Summer 2027
-- **Lockheed Martin**: [Cyber Software Engineer Intern 🇺🇸](https://go.vansh.nyc/28v?s=y)  
-  Herndon, VA · Summer 2027
-- **MACOM**: [Linear Photonics Software Engineering Intern](https://go.vansh.nyc/28r?s=y)  
-  Hamilton Township, NJ · Summer 2027
-- **Murata**: [Test Engineering Software Development Intern](https://go.vansh.nyc/28o?s=y)  
-  United States · Summer 2027
-- **Amentum**: [Intern - Software Engineer Summer Intern](https://www.amentum.com)  
-  Huntsville, AL
-- **Intuitive**: [Computer Vision Software Engineering Intern](https://www.intuitive.com)  
-  Sunnyvale, CA
-- **United Educators**: [Data Engineering Intern](https://www.ue.org)  
-  Bethesda, MD
+## Design & UX (1)
+- **Pegasystems**: [UX Engineering Intern](https://go.vansh.nyc/296?s=y)  
+  Waltham, MA · Summer 2027
 
-## Data (34)
-- **Port Authority NY NJ**: [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false)  
-  NYC · Summer 2027 · posted 2026-12-23
-- **OceanX**: [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004)  
-  NYC · Summer 2027 · posted 2026-12-23
-- **OceanX**: [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004)  
-  NYC · Summer 2027 · posted 2026-12-23
-- **Silna Health**: [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true)  
-  NYC · Summer 2027 · posted 2026-12-23
-- **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)  
-  Lake Forest, IL · Summer 2027 · posted 2026-12-24
-- **Guardant Health**: [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Guardant Health**: [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)  
-  Palo Alto, CA · Summer 2027 · posted 2026-12-24
-- **Summit Credit Union**: [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351)  
-  Cottage Grove, WI · Summer 2027 · posted 2026-12-24
-- **Neurocrine Biosciences**: [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582)  
-  San Diego, CA · Summer 2027 · posted 2026-12-23
-- **Neurocrine Biosciences**: [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599)  
-  San Diego, CA · Summer 2027 · posted 2026-12-23
-- **INTERA**: [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187)  
-  Richland, WA · Summer 2027 · posted 2026-12-23
-- **NetApp**: [AI Intern](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors)  
-  San Jose, CA · posted 2026-12-23
-- **Evolve Technology**: [Machine Learning Engineer Intern - Edge AI & Model Optimization](https://apply.workable.com/evolv-technology/j/46D1F60503/apply)  
-  Waltham, MA · Summer 2027 · posted 2026-12-23
-- **Weave**: [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true)  
-  Lehi, UT · posted 2026-12-23
-- +19 more in `data/new_today.csv`
+## Software (33)
+- **Siemens**: [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871)  
+  Remote in USA · Summer 2027 · posted 2026-12-25
+- **Siemens**: [Software Development Intern - Simulation and Test Solutions](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928)  
+  Remote in USA · Summer 2027 · posted 2026-12-25
+- **IBM**: [AI Foundations Research Intern - Software Engineer](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307)  
+  Cambridge, MA; San Jose, CA; Yorktown Heights, NY · Summer 2027 · posted 2026-12-25
+- **IBM**: [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214)  
+  San Jose, CA; Durham, NC; NYC; Poughkeepsie, NY · Summer 2027 · posted 2026-12-25
+- **IBM**: [Application Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797)  
+  Buffalo, NY · Summer 2027 · posted 2026-12-25
+- **IBM**: [Back End Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876)  
+  Poughkeepsie, NY · Summer 2027 · posted 2026-12-25
+- **IBM**: [Microarchitecture / Software Intern - AI Accelerators Research](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416)  
+  Yorktown Heights, NY · Summer 2027 · posted 2026-12-25
+- **Brooklyn Public Library**: [Web Applications Intern - Web Applications](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438)  
+  Brooklyn, NY · Summer 2027 · posted 2026-12-15
+- **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1)  
+  Wilmington, OH · posted 2026-12-25
+- **Plexus**: [Software Engineer Intern - Summer 2027](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782)  
+  Neenah, WI · Summer 2027 · posted 2026-12-25
+- **Brady**: [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506)  
+  Milwaukee, WI · posted 2026-12-25
+- **Intuitive Machines**: [Flight Software Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295)  
+  Houston, TX · Summer 2027 · posted 2026-12-25
+- **Siemens**: [Software Development Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926)  
+  Burlington, MA · Summer 2027 · posted 2026-12-25
+- **Siemens**: [Physical Design & Product Engineering Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573)  
+  Santa Clara, CA · Summer 2027 · posted 2026-12-25
+- **Siemens**: [Software Engineer Intern - Product Engineering Software](https://siemens.avature.net/en_US/externaljobs/JobDetail/532917)  
+  Costa Mesa, CA · Summer 2027 · posted 2026-12-25
+- +18 more in `data/new_today.csv`
+
+## Data (35)
+- **IBM**: [AI Foundations Research Co-op](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632)  
+  Yorktown Heights, NY · posted 2026-12-25
+- **IBM**: [AI-Native Hardware-Software Co-design Research Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725)  
+  San Jose, CA; Yorktown Heights, NY · Summer 2027 · posted 2026-12-25
+- **IBM**: [AI Foundations Research Intern - Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827)  
+  Cambridge, MA; San Jose, CA; Yorktown Heights, NY · Summer 2027 · posted 2026-12-25
+- **iA**: [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1)  
+  Binghamton, NY · Summer 2027 · posted 2026-12-25
+- **Siemens**: [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764)  
+  Remote in USA; Princeton, NJ · posted 2026-12-25
+- **Siemens**: [System Simulation and AI-driven Design Engineer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763)  
+  Remote in USA; Princeton, NJ · posted 2026-12-25
+- **Siemens**: [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)  
+  Remote in USA · Spring 2027 · posted 2026-12-25
+- **Elire**: [Summer 2027 AI Infrastructure & Networking Consulting Internship](https://elire.com)  
+  Remote - Minneapolis, MN · Summer 2027
+- **Grande Cheese Company**: [Sales Analytics Intern](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf)  
+  Fond du Lac, WI · posted 2026-12-25
+- **Kent Worldwide**: [Marketing Analyst Intern](https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71)  
+  Muscatine, IA · posted 2026-12-25
+- **Stanford University**: [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053)  
+  Menlo Park, CA · Summer 2027 · posted 2026-12-25
+- **Metropolitan Family Services**: [Business Intelligence Intern - Information Systems Department](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981)  
+  Chicago, IL · posted 2026-12-25
+- **LG Energy Solution Vertech**: [Data Science Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1)  
+  Westborough, MA · posted 2026-12-25
+- **LG Energy Solution Vertech**: [BESS Analyst Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1)  
+  Westborough, MA · posted 2026-12-25
+- **LG Energy Solution Vertech**: [Data Quality Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1)  
+  Westborough, MA · posted 2026-12-25
+- +20 more in `data/new_today.csv`
