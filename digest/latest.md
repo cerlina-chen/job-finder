@@ -1,73 +1,66 @@
-# New since last run · 2026-12-26
+# New since last run · 2026-12-27
 
-182 new · 4282 relevant roles tracked in total
+31 new · 4297 relevant roles tracked in total
 
-## Design & UX (1)
-- **Stellantis**: [Product Design Office – AI Design Intern - PDO](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206)  
-  Auburn Hills, MI · Summer 2027 · posted 2026-12-25
+## Software (14)
+- **CLEAR**: [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848)  
+  NYC · Summer 2027 · posted 2026-12-27
+- **Publishers Circulation Fulfillment**: [IT Intern - Software Development](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470)  
+  Remote in USA · Summer 2027 · posted 2026-12-18
+- **Endeavour**: [Edged Energy - 2027 Summer Infrastructure Engineering Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009)  
+  United States (Remote); Remote · Summer 2027 · posted 2026-12-16
+- **Cypherpunk**: [Software Engineering Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)  
+  New York City · Summer 2027 · posted 2026-12-10
+- **Publishers Circulation Fulfillment**: [Software Development Intern, IT](https://go.vansh.nyc/2aU?s=y)  
+  Remote United States · Summer 2027
+- **Data Device Corporation**: [Software Engineer Intern - Software](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply)  
+  Poway, CA · posted 2026-12-27
+- **American Industrial Transport**: [Software Development & Quality Assurance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160)  
+  St Charles, MO · posted 2026-12-27
+- **ACS Technologies**: [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3)  
+  Florence, SC; South Carolina; Greenville, SC · posted 2026-12-26
+- **City of Saint Paul**: [GIS Engineering Intern](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0)  
+  St Paul, MN · Winter 2027, Summer 2027 · posted 2026-12-02
+- **Spotlight**: [Software Development Intern](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor)  
+  Kansas City, MO · Summer 2027 · posted 2026-12-02
+- **E-gineering**: [Summer 2027 Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002)  
+  Indianapolis, IN · Summer 2027 · posted 2026-12-01
+- **Lynco Products**: [Front End Developer Intern](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460)  
+  Milan, IL · Spring 2027, Summer 2027 · posted 2026-09-14
+- **Sargent & Lundy**: [Software Engineer Intern](https://go.vansh.nyc/2aV?s=y)  
+  Chicago, IL · Summer 2027
+- **Lockheed Martin**: [Software Engineer Intern - Summer 2027](https://www.lockheedmartin.com)  
+  Huntsville, AL · Summer 2027
 
-## Software (78)
-- **Constellis**: [AI Engineering Intern](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506)  
-  Remote in USA; Herndon, VA · posted 2026-12-26
-- **Valley National Bank**: [Data Engineering Intern](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000)  
-  Morristown, NJ; NYC · posted 2026-12-26
-- **Hidden Level**: [Full Stack Software Engineer Intern - Summer 2027](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1)  
-  Syracuse, NY · Summer 2027 · posted 2026-12-25
-- **Hidden Level**: [Embedded Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1)  
-  Syracuse, NY · Summer 2027 · posted 2026-12-25
-- **Cypherpunk Technologies**: [Software Engineering Intern](https://www.cypherpunk.com)  
-  New York City, NY
-- **SPX Technologies**: [Embedded Software Engineer Intern](https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors)  
-  Fremont, CA · posted 2026-12-26
-- **SPX Technologies**: [Software Engineer Generative AI Intern](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors)  
-  Elk Grove Village, IL · Summer 2027 · posted 2026-12-26
-- **Teleflex**: [Software Engineer Intern](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors)  
-  Morrisville, NC · Summer 2027 · posted 2026-12-26
-- **CRH**: [Data Engineering Intern](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors)  
-  Atlanta, GA · Spring 2027, Summer 2027 · posted 2026-12-26
-- **Landis+Gyr**: [Software Engineering Intern - IoT & Device Data Analytics](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors)  
-  Alpharetta, GA · posted 2026-12-26
-- **Hubbell**: [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors)  
-  Herndon, VA · Summer 2027 · posted 2026-12-26
-- **Hubbell**: [Test Engineering Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors)  
-  St. Louis, MO · Summer 2027 · posted 2026-12-26
-- **Hubbell**: [Engineering Intern - Software](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors)  
-  St. Louis, MO · Summer 2027 · posted 2026-12-26
-- **London Computer Systems**: [Software Development Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22)  
-  Cincinnati, OH · posted 2026-12-26
-- **Lam Research**: [Computational Software Engineering Intern](https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors)  
-  Waltham, MA · Summer 2027 · posted 2026-12-26
-- +63 more in `data/new_today.csv`
-
-## Data (103)
-- **National Basketball Players Association**: [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157)  
-  NYC · Summer 2027 · posted 2026-12-26
-- **National Basketball Players Association**: [Player Operations, Research & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12)  
-  NYC · Summer 2027 · posted 2026-12-26
-- **New York Power Authority**: [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors)  
-  White Plains, NY · Summer 2027 · posted 2026-12-26
-- **New York Power Authority**: [Data Management Intern](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors)  
-  White Plains, NY · Summer 2027 · posted 2026-12-26
-- **Linde**: [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde)  
-  Tonawanda, NY · Summer 2027 · posted 2026-12-26
-- **Linde**: [Generative Artificial Intelligence & Machine Learning Intern](https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde)  
-  Tonawanda, NY · posted 2026-12-26
-- **Stellantis**: [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300)  
-  Auburn Hills, MI; Remote in USA · Winter 2027, Spring 2027, Summer 2027, Fall 2027 · posted 2026-12-25
-- **Siemens**: [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)  
-  Remote in USA · Spring 2027 · posted 2026-12-25
-- **Siemens**: [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520)  
-  Remote in USA · Spring 2027 · posted 2026-12-25
-- **Take Two**: [Data Intelligence Analyst Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569)  
-  NYC · Summer 2027 · posted 2026-12-17
-- **Take Two**: [Analytics Intern](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689)  
-  NYC · Summer 2027 · posted 2026-12-17
-- **Endeavour**: [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
-  Remote in USA · Summer 2027 · posted 2026-12-16
-- **Fund for Public Health in New York City**: [Food Access Data Intern](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882)  
-  Brooklyn, NY · posted 2026-11-20
-- **MS Transverse Insurance Group**: [Data Engineer Intern](https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089)  
-  NYC · posted 2026-10-16
-- **Greater New York Mutual Insurance Company**: [Data Science Intern - Summer 2027](https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575)  
-  NYC · Summer 2027 · posted 2026-10-09
-- +88 more in `data/new_today.csv`
+## Data (17)
+- **CLEAR**: [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)  
+  NYC · Summer 2027 · posted 2026-12-27
+- **Endeavour**: [2027 Summer BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
+  United States (Remote); Remote · Summer 2027 · posted 2026-12-16
+- **American Industrial Transport**: [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114)  
+  St Charles, MO · posted 2026-12-27
+- **Air Transport Services Group**: [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65)  
+  Wilmington, OH · posted 2026-12-26
+- **Air Transport Services Group**: [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685)  
+  Wilmington, OH · posted 2026-12-26
+- **Air Transport Services Group**: [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)  
+  Wilmington, OH · Summer 2027 · posted 2026-12-26
+- **Advanced Assembly Products**: [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812)  
+  Van Buren Twp, MI · posted 2026-12-26
+- **Fishbeck**: [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421)  
+  Grand Rapids, MI · posted 2026-12-26
+- **Kentucky Personnel Cabinet**: [Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet)  
+  Frankfort, KY · posted 2026-12-26
+- **Central Arizona Project**: [Data Science Intern - Water Resources](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0)  
+  Phoenix, AZ · Summer 2027 · posted 2026-12-17
+- **Girl Scouts of Eastern Missouri**: [Data Quality Intern](https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679)  
+  St. Louis, MO · Summer 2027 · posted 2026-12-01
+- **Tenet Healthcare**: [Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
+  Dallas, TX, United States · Summer 2027 · posted 2026-11-05
+- **Navitas Semiconductor**: [Wafer Yield & Data Analytics Intern](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156)  
+  Torrance, CA · posted 2026-09-15
+- **MP+F**: [Data Analytics Intern](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067)  
+  Nashville, TN · Summer 2027 · posted 2026-09-14
+- **ENGIE**: [AI Governance & Agent Development Intern](https://go.vansh.nyc/2b9?s=z)  
+  Houston, TX
+- +2 more in `data/new_today.csv`
