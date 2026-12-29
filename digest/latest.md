@@ -1,69 +1,69 @@
-# New since last run · 2026-12-28
+# New since last run · 2026-12-29
 
-83 new · 4353 relevant roles tracked in total
+49 new · 4358 relevant roles tracked in total
 
-## Software (42)
-- **TerraForm Power**: [Performance Engineering Intern](https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8)  
-  NYC · Summer 2027 · posted 2026-12-28
-- **Trinzic**: [Software Application Developer Intern](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570)  
-  Remote in USA; Silver Spring, MD · posted 2026-12-28
-- **Trinzic**: [Software Application Developer Intern - GOES-R Series Satellites](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568)  
-  Remote in USA; Silver Spring, MD · posted 2026-12-28
-- **Trinzic**: [Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571)  
-  Remote in USA; Silver Spring, MD · posted 2026-12-28
-- **Trinzic**: [Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572)  
-  Remote in USA; Silver Spring, MD · posted 2026-12-28
-- **Cypherpunk**: [Software Engineer Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true)  
-  NYC · Summer 2027 · posted 2026-12-10
-- **KBR Wyle Services**: [Software Application Developer Intern for GOES-R Series Satellites](https://go.vansh.nyc/2br?s=z)  
-  Remote United States Silver Spring, MD
-- **ITW**: [Software Development Intern- Summer 2027](https://www.itw.com/)  
-  Remote - Florida, USA +8 · Summer 2027
-- **ITW**: [Software Consultant- Summer 2027 Intern](https://www.itw.com/)  
-  Remote - Texas, USA · Summer 2027
-- **Reid Petroleum**: [Software Development Paid Internship](https://reidpetroleum.com)  
-  Lockport, NY
-- **Lyric**: [Software Engineering Internship](https://lyric.ai/)  
-  Remote - USA
-- **Hidden Level**: [Embedded Software Engineering Intern - Summer 2027](https://www.hiddenlevel.com)  
-  Syracuse, NY · Summer 2027
-- **Avarint**: [DIADS Software Engineer Intern](https://www.avarint.com)  
-  Buffalo, NY
-- **Hidden Level**: [Full Stack Software Engineering Intern - Summer 2027](https://www.hiddenlevel.com)  
-  Syracuse, NY · Summer 2027
-- **Leonardo DRS**: [Embedded Software Engineer Intern](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors)  
-  Goleta, CA · Summer 2027 · posted 2026-12-28
-- +27 more in `data/new_today.csv`
+## Software (27)
+- **Altis**: [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true)  
+  NYC · Summer 2027 · posted 2026-12-29
+- **Paylocity**: [Implementation Software Engineer Intern](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634)  
+  Pittsford, NY · Summer 2027 · posted 2026-12-19
+- **Paylocity**: [Software Engineer Intern - AI Labs](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121)  
+  Pittsford, NY · Summer 2027 · posted 2026-10-02
+- **Redwire**: [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f)  
+  Centennial, CO · Summer 2027 · posted 2026-12-29
+- **United States Steel**: [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655)  
+  Pittsburgh, PA · posted 2026-12-29
+- **United States Steel**: [IT / Software Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474)  
+  Fairfield, AL · Summer 2027 · posted 2026-12-29
+- **Progress Rail**: [Software Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481)  
+  Southlake, TX · posted 2026-12-29
+- **BAE Systems**: [Software Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042)  
+  Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH · Summer 2027 · posted 2026-12-29
+- **BAE Systems**: [Software Engineer 2 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469)  
+  Wayne, NJ · Summer 2027 · posted 2026-12-29
+- **BAE Systems**: [Software Engineer 1 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347)  
+  United States · Summer 2027 · posted 2026-12-29
+- **Cologix**: [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply)  
+  Columbus, OH · Summer 2027 · posted 2026-12-29
+- **Woven**: [Software Engineer Intern - Embedded](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply)  
+  Palo Alto, CA; Ann Arbor, MI · posted 2026-12-29
+- **Woven**: [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply)  
+  Ann Arbor, MI · posted 2026-12-29
+- **Redwire**: [Simulation Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59)  
+  Denver, CO · Summer 2027 · posted 2026-12-29
+- **Codal**: [Full Stack Software Engineer Intern](http://codal.jobs/?gh_jid=5520773008)  
+  Chicago, IL · Summer 2027 · posted 2026-12-28
+- +12 more in `data/new_today.csv`
 
-## Data (41)
-- **The Opportunity Network**: [Graduate Intern - Partnerships Data and Evaluation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3)  
-  Remote in USA · Winter 2027 · posted 2026-12-28
-- **Blackstone**: [Investment Data Science Summer Analyst Intern](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788)  
-  NYC · Summer 2028 · posted 2026-12-28
-- **Port Authority NY NJ**: [Technology & Data Analytics Intern](https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false)  
-  NYC · Summer 2027 · posted 2026-12-28
-- **Blackstone**: [Data Science Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862)  
-  NYC · Summer 2027 · posted 2026-08-21
-- **Blackstone**: [Investment Data Science Analyst Intern](https://go.vansh.nyc/2bq?s=y)  
+## Data (22)
+- **Port Authority NY NJ**: [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false)  
+  NYC · Summer 2027 · posted 2026-12-29
+- **Paylocity**: [Machine Learning Engineer Intern](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853)  
+  Rochester, NY · posted 2026-12-04
+- **Port Authority NY NJ**: [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg?s=y)  
   New York, NY · Summer 2027
-- **BioMarin Pharmaceutical**: [Intern - AI Data Scientist](https://biomarin.com)  
-  Remote - USA
-- **Boll & Branch**: [AI & QA Automation Intern](https://www.bollandbranch.com)  
-  New York City, NY
-- **Milwaukee Bucks**: [Business Strategy & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38)  
-  Milwaukee, WI · Summer 2027 · posted 2026-12-28
-- **ICM**: [Commercial Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106)  
-  Colwich, KS · Summer 2027 · posted 2026-12-28
-- **CareSource**: [Workforce Analytics Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766)  
-  Dayton, OH; United States · posted 2026-12-28
-- **Genentech**: [Applied AI for In Vivo Scientific Workflows Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248)  
-  South SF · Summer 2027 · posted 2026-12-28
-- **Brightstar Lottery**: [AI & Automation Analyst Intern](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors)  
-  Providence, RI · posted 2026-12-28
-- **AriensCo**: [Data Scientist Intern](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360)  
-  United States · Summer 2027 · posted 2026-12-28
-- **Ingersoll Rand**: [AI SAP Center of Excellence Intern](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors)  
-  Davidson, NC · Summer 2027 · posted 2026-12-28
-- **RWE**: [AI Engineer Intern](https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors)  
-  Austin, TX; Chicago, IL · Summer 2027 · posted 2026-12-28
-- +26 more in `data/new_today.csv`
+- **Progress Rail**: [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252)  
+  Southlake, TX · posted 2026-12-29
+- **ALTREN AI**: [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply)  
+  Santa Monica, CA · Summer 2027 · posted 2026-12-29
+- **ALTREN AI**: [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply)  
+  Santa Monica, CA · Summer 2027 · posted 2026-12-29
+- **Archer Daniels Midland**: [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907)  
+  Decatur, IL · Summer 2027 · posted 2026-12-29
+- **Institute of Foundation Models**: [AI Research Intern - Product](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply)  
+  Sunnyvale, CA · posted 2026-12-29
+- **Cologix**: [Business Intelligence & Data Analytics Intern](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply)  
+  Ashburn, VA; Columbus, OH; Denver, CO · Summer 2027 · posted 2026-12-29
+- **Jack Henry**: [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712)  
+  Allen, TX; Springfield, MO · Summer 2027 · posted 2026-12-29
+- **Boston Children's Hospital**: [Research Data Quality Intern - College COACH Program](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765)  
+  Boston, MA · Summer 2027 · posted 2026-12-28
+- **Boston Children's Hospital**: [People Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841)  
+  Boston, MA · Summer 2027 · posted 2026-12-28
+- **Boston Children's Hospital**: [AI + Healthcare Intern - COACH College Program](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854)  
+  Boston, MA · Summer 2027 · posted 2026-12-28
+- **Boston Children's Hospital**: [Machine Learning in Brain Image Analysis Intern - COACH College](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774)  
+  Boston, MA · Summer 2027 · posted 2026-12-28
+- **Bank of Montreal**: [AI Intern - Summer 2027 - Internship - 10 weeks](https://www.bmo.com)  
+  Chicago, IL · Summer 2027
+- +7 more in `data/new_today.csv`
