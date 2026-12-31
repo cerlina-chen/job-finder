@@ -1,69 +1,62 @@
-# New since last run · 2026-12-30
+# New since last run · 2026-12-31
 
-88 new · 4371 relevant roles tracked in total
+27 new · 4369 relevant roles tracked in total
 
-## Software (42)
-- **Loop**: [2027 Summer Intern | AI Software Engineer (NY)](https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe)  
-  New York, NY · Summer 2027
-- **Glydways**: [Autonomy Software Engineering Intern](https://go.vansh.nyc/2cQ?s=y)  
-  Remote United States · Summer 2027
-- **SkillSecure X**: [Full Stack Web Developer Intern - Remote](https://skillsecurex.com)  
-  USA
-- **Parsons**: [AI/ML Engineering Intern Summer 2027](https://www.parsons.com)  
-  Remote - Centreville, VA · Summer 2027
-- **Haemonetics**: [Software Development Intern - R&D](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359)  
-  Boston, MA · Summer 2027 · posted 2026-12-30
-- **Terac**: [Engineering Intern](https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true)  
-  SF · Summer 2027 · posted 2026-12-30
-- **CAPITAL Services**: [Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28)  
-  Sioux Falls, SD · Summer 2027 · posted 2026-12-30
-- **Kinetic Vision**: [Web and Cloud Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1)  
-  Cincinnati, OH · Summer 2027 · posted 2026-12-30
-- **UVA Health**: [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://careers.uvahealth.org/us/en/job/R0089451)  
-  Charlottesville, VA · posted 2026-12-30
-- **Woven**: [Software Engineer, Full Stack (Internship)](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd)  
+## Design & UX (1)
+- **Activision-Blizzard**: [Summer Intern UI/UX Tech Design - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072)  
+  Middleton, WI · Summer 2027 · posted 2026-12-11
+
+## Software (10)
+- **Qualitest**: [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors)  
+  Remote in USA · posted 2026-12-30
+- **Univera Healthcare**: [AI Engineering Intern](https://go.vansh.nyc/2dq?s=z)  
+  6 locations  Rochester, NY De Witt, NY Utica, NY Albany, NY 
+- **Nuro**: [Embedded Software Engineer Intern](https://nuro.ai/careersitem?gh_jid=8470421)  
+  Mountain View, CA · Summer 2027 · posted 2026-12-31
+- **CNH Industrial**: [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors)  
+  Oak Brook, IL · Summer 2027 · posted 2026-12-31
+- **ROC**: [SDK Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1)  
+  Denver, CO · posted 2026-12-30
+- **Woven**: [Software Engineer Intern - Full Stack](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply)  
   Ann Arbor, MI · posted 2026-12-30
-- **Forj Medical**: [Software Engineer Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073)  
-  Vadnais Heights, MN · Summer 2027 · posted 2026-12-29
-- **Forj Medical**: [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085)  
-  St Paul, MN · Summer 2027 · posted 2026-12-29
-- **SAIC**: [Junior Embedded Software Engineer Intern](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251)  
-  Panama City Beach, FL · posted 2026-12-29
-- **Loop**: [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1)  
-  Chicago, IL · Summer 2027 · posted 2026-12-29
-- **Woven**: [Software Engineer, Tooling (Internship)](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296)  
-  Ann Arbor, MI · posted 2026-12-29
-- +27 more in `data/new_today.csv`
+- **Idaho National Laboratory**: [Embedded Software Engineer Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517)  
+  Idaho Falls, ID · Summer 2027 · posted 2026-12-30
+- **Nuro**: [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421)  
+  Mountain View, California (HQ) · Summer 2027 · posted 2026-12-30
+- **SetPoint Medical**: [Systems Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293)  
+  Valencia, Santa Clarita, CA · Summer 2027 · posted 2026-12-19
+- **Woven by Toyota**: [Software Engineer, Full Stack Intern](https://go.vansh.nyc/2ds?s=y)  
+  Ann Arbor, MI · Summer 2027
 
-## Data (46)
-- **Takeda**: [AI/ML for Drug Discovery Intern](https://go.vansh.nyc/2cT?s=y)  
-  Cambridge, MA · Summer 2027
-- **Qualitest**: [Enablement Intern - AI Center of Excellence](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors)  
-  Remote in USA · posted 2026-12-29
-- **CareSource**: [2027 Summer Internship Program - Data Science Intern](https://caresource.com/)  
-  Remote - USA
-- **DC Water**: [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384)  
-  Washington, DC · Summer 2027 · posted 2026-12-30
-- **DC Water**: [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390)  
-  Washington, DC · Summer 2027 · posted 2026-12-30
-- **DC Water**: [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)  
-  Washington, DC · Summer 2027 · posted 2026-12-30
-- **DC Water**: [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402)  
-  Washington, DC · Summer 2027 · posted 2026-12-30
-- **DC Water**: [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396)  
-  Washington, DC · Summer 2027 · posted 2026-12-30
-- **Green Bay Packaging**: [Data Analytics Intern](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5)  
+## Data (16)
+- **WK Kellogg Co**: [Sales Planning Analyst Intern](https://jobs.wkkellogg.com/us/en/job/18385)  
+  Battle Creek, MI · posted 2026-12-31
+- **The Church of Jesus Christ of Latter-day Saints**: [Data Analytics Intern - Meetinghouse Facilities](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728)  
+  Salt Lake City, UT · posted 2026-12-31
+- **Shamrock Trading**: [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664)  
+  Overland Park, KS · Summer 2027 · posted 2026-12-31
+- **UBS**: [AI & Automation Intern](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773)  
+  Birmingham, MI · posted 2026-12-31
+- **The Venetian Resort Las Vegas**: [Enterprise Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56905)  
+  Las Vegas, NV · posted 2026-12-30
+- **The Venetian Resort Las Vegas**: [WFM & Labor Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56904)  
+  Las Vegas, NV · posted 2026-12-30
+- **U.S. Venture**: [Data Analytics Engineer Intern](https://careers.usventure.com/us/en/job/R8572)  
   Green Bay, WI · Summer 2027 · posted 2026-12-30
-- **Haemonetics**: [Service Org Analytics Intern](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354)  
-  Boston, MA · Summer 2027 · posted 2026-12-30
-- **Astera Labs**: [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005)  
-  San Jose, CA · posted 2026-12-30
-- **CAPITAL Services**: [Data Scientist Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89)  
-  Sioux Falls, SD · Summer 2027 · posted 2026-12-30
-- **Brooks Running**: [Run Research Data Science Intern](https://careers.brooksrunning.com/us/en/job/P-100095)  
-  Seattle, WA · Summer 2027 · posted 2026-12-30
-- **Brooks Running**: [AI & Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100099)  
-  Seattle, WA · Summer 2027 · posted 2026-12-30
-- **Brooks Running**: [AI and Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100098)  
-  Seattle, WA · Summer 2027 · posted 2026-12-30
-- +31 more in `data/new_today.csv`
+- **ITI Engineering**: [Applied AI Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1)  
+  Winter Springs, FL · posted 2026-12-30
+- **Sweetwater**: [Data Products Intern](https://careers.sweetwater.com/us/en/job/P-101809)  
+  Fort Wayne, IN · posted 2026-12-30
+- **Tucson Electric Power**: [Enterprise Data & Analytics Intern - Information Systems](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598)  
+  Tucson, AZ · posted 2026-12-30
+- **Tucson Electric Power**: [Student Intern - IS Enterprise Data & Analytics](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597)  
+  Tucson, AZ · posted 2026-12-30
+- **Dalio Family Office**: [IT Data Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004)  
+  Westport, CT · Summer 2027 · posted 2026-12-30
+- **State of Iowa**: [Engineering Data Analytics Intern](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0)  
+  Ames, IA · Summer 2027 · posted 2026-12-30
+- **Houlihan Lokey**: [Financial Analyst Intern - Transaction Advisory Services, Digital Value Creation](https://hl.wd1.myworkdayjobs.com/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Digital-Value-Creation----Multiple-Locations_R3821)  
+  Dallas, TX; Chicago, IL · Summer 2028 · posted 2026-12-01
+- **PanAgora**: [Data Scientist Intern 🛂](https://go.vansh.nyc/2dR?s=y)  
+  Greenwood Village, CO · Summer 2027
+- +1 more in `data/new_today.csv`
