@@ -1,73 +1,68 @@
-# New since last run · 2027-01-01
+# New since last run · 2027-01-02
 
-75 new · 4398 relevant roles tracked in total
+30 new · 4409 relevant roles tracked in total
 
 ## Design & UX (1)
-- **Stuller**: [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US)  
-  Lafayette, LA · posted 2027-01-01
+- **Cboe Global Markets**: [UX Designer Intern](https://www.cboe.com)  
+  Chicago, IL +2
 
-## Software (34)
-- **Pollen**: [Software Engineering Intern](https://go.vansh.nyc/2e8?s=z)  
-  New York, NY
-- **Zingage**: [🏴‍☠️ Software Engineer - Intern or Co-Op](https://zingage.com)  
-  New York City, NY
-- **Adidas**: [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors)  
-  Portland, OR · Summer 2027 · posted 2027-01-01
-- **The Church of Jesus Christ of Latter-day Saints**: [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)  
-  Riverton, UT; Lehi, UT · Summer 2027, Fall 2027 · posted 2027-01-01
-- **Ebfr**: [2027 Software Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988)  
-  Hanover, MD, United States · Summer 2027 · posted 2026-12-01
-- **ICCU**: [Software Development Intern](https://go.vansh.nyc/2dU?s=y)  
-  Meridian, ID · Summer 2027
-- **Avary.ai**: [Full-Stack Software Engineer Intern](https://avary.ai)  
-  USA
-- **Woven by Toyota**: [Software Engineer - Full Stack - Internship](https://woven.toyota)  
-  Ann Arbor, MI
-- **Haemonetics**: [Internship - R&D Software Development - Hybrid - Boston](https://www.haemonetics.com)  
-  Boston, MA
-- **Hologic**: [Co-op - Software Engineer](https://hologic.com)  
-  Marlborough, MA
-- **Primordiant**: [Intern - Robot Software](https://www.primordiant.com)  
-  Menlo Park, CA
-- **General Motors Financial Company**: [Intern - Software Development Engineer](https://www.gmfinancial.com)  
-  Irving, TX
-- **Starkey**: [Software Engineering Intern](https://starkey.com)  
-  Eden Prairie, MN
-- **Charta Health**: [Software Engineer - FDE / Platform - Intern](https://chartahealth.com/)  
-  San Francisco, CA +1
-- **Emerson**: [Cloud Software Engineering Intern](https://emerson.com)  
-  Austin, TX
-- +19 more in `data/new_today.csv`
-
-## Data (40)
-- **IBM**: [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)  
-  San Jose, CA; Yorktown Heights, NY · Summer 2027 · posted 2026-12-31
-- **City of New York**: [Data Science Graduate Intern](https://www.nyc.gov)  
-  New York City, NY
-- **Molina Healthcare**: [Data Analytics Internship - Remote - Summer 2027 - Undergraduate](https://molinahealthcare.com)  
+## Software (13)
+- **CUBRC**: [Software Engineer Intern](https://cubrc.org)  
+  Buffalo, NY
+- **Asbury Automotive Group**: [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983)  
+  Sandy Springs, GA · posted 2027-01-01
+- **WingSwept**: [Full Stack Web Developer Intern](https://go.vansh.nyc/2ec?s=z)  
+  Garner, NC
+- **SetPoint Medical**: [Quality - Software Validation Internship/Co-Op](https://www.setpointmedical.com)  
+  Valencia, CA
+- **Idaho National Laboratory**: [Embedded Software Engineering Intern - Summer 2027](https://inl.gov)  
+  Idaho Falls, ID · Summer 2027
+- **Monolithic Power Systems**: [iOS / iPadOS Engineering Intern](https://www.monolithicpower.com)  
+  San Jose, CA
+- **Lanteris Space**: [Flight Software Intern](https://www.lanterisspace.com/)  
+  Houston, TX
+- **Lanteris Space**: [Simulation and Modeling Software Intern](https://www.lanterisspace.com/)  
+  Houston, TX
+- **SAP**: [SAP iXp Intern - Full-Stack Software Engineer](https://sap.com)  
+  Palo Alto, CA
+- **Lockheed Martin**: [Cyber Software Engineer Intern - Summer 2027](https://www.lockheedmartin.com)  
+  Herndon, VA · Summer 2027
+- **FEMSA**: [Software Engineer](https://www.femsa.com)  
+  Los Alamitos, CA
+- **Buckle**: [Software Engineering Internship - Summer 2027](https://buckle.com)  
+  Kearney, NE · Summer 2027
+- **DICK'S Sporting Goods**: [Software Engineering - Summer 2027 Corporate Internship](https://www.dickssportinggoods.com)  
   USA · Summer 2027
-- **Verition Group**: [2027 Internship - AI Associate: Equity Long/Short](https://www.verition.com)  
-  New York City, NY +4
-- **Tradeweb**: [Summer 2027 Human Resources Data & Analytics Internship](https://tradeweb.com)  
-  New York City, NY · Summer 2027
-- **ASTM International**: [Additive Manufacturing Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92)  
-  West Conshohocken, PA; United States · Summer 2027 · posted 2027-01-01
-- **ASTM International**: [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42)  
-  West Conshohocken, PA; United States · Summer 2027 · posted 2027-01-01
-- **ASTM International**: [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33)  
-  West Conshohocken, PA; United States · Summer 2027 · posted 2027-01-01
-- **Dollar Tree**: [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)  
-  Chesapeake, VA · Summer 2027 · posted 2027-01-01
-- **Dollar Tree**: [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)  
-  Chesapeake, VA · Summer 2027 · posted 2027-01-01
-- **Great West Casualty Company**: [Data Science Intern](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906)  
-  South Sioux City, NE; Sioux City, IA · posted 2026-12-31
-- **Empower**: [Data Scientist Intern](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444)  
-  Greenwood Village, CO · Summer 2027 · posted 2026-12-31
-- **Overwatch Imaging**: [Computer Vision Intern - Computer Vision/AI](https://overwatchimaging.bamboohr.com/careers/102/)  
-  Hood River, OR · posted 2026-12-31
-- **Samsung Research America**: [Summer Intern - AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002)  
-  Plano, TX · Summer 2027 · posted 2026-12-31
-- **City of Seattle**: [Data Analyst Intern](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0)  
-  Seattle, WA · posted 2026-12-22
-- +25 more in `data/new_today.csv`
+
+## Data (16)
+- **Textron**: [Data Analyst Intern, Sales](https://go.vansh.nyc/2ed?s=y)  
+  Wichita, KS · Summer 2027
+- **Great American Insurance Group**: [Technical Analyst Intern](https://go.vansh.nyc/2eb?s=y)  
+  Cincinnati, OH · Summer 2027
+- **ASTM International**: [Intern - Additive Manufacturing Data Analyst](https://www.astm.org)  
+  West Conshohocken, PA
+- **Dollar Tree**: [Real Estate Intern - Property Management Data Analytics](https://www.dollartree.com)  
+  Chesapeake, VA
+- **Empower**: [Summer 2027 Intern - Data Scientist](https://empower.com)  
+  Greenwood Village, CO · Summer 2027
+- **Overwatch Imaging**: [Internship Opportunity - Computer Vision/AI](https://overwatchimaging.com)  
+  Hood River, OR
+- **Summit Credit Union**: [Summer 2027 - Data Analyst Internship](https://www.summitcreditunion.com)  
+  Cottage Grove, WI · Summer 2027
+- **Energy Transfer**: [Intern - Data Analytics / UNB](https://www.energytransfer.com)  
+  Dallas, TX
+- **Energy Transfer**: [Intern - Data Analytics](https://www.energytransfer.com)  
+  Dallas, TX
+- **Calamos Investments**: [Wealth Management Intern - Data Analytics & Client Service](https://www.calamos.com)  
+  Chicago, IL
+- **Lanteris Space**: [Data Analytics Intern](https://www.lanterisspace.com/)  
+  Phoenix, AZ
+- **SAP**: [SAP iXp Intern - AI Scientist](https://sap.com)  
+  Palo Alto, CA
+- **1st Source**: [Intern - Information Technology - AI & Intelligent Automation - South Bend - IN - Summer 2027](https://www.1stsource.com)  
+  South Bend, IN · Summer 2027
+- **Applied Materials**: [Summer 2027 Data Analyst Intern- Bachelor's - Santa Clara - CA](https://www.appliedmaterials.com)  
+  Santa Clara, CA · Summer 2027
+- **GTI Energy**: [Intern - Data Science - Summer 2027](https://gti.energy)  
+  Des Plaines, IL · Summer 2027
+- +1 more in `data/new_today.csv`
